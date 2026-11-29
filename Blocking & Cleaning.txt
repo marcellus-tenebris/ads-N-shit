@@ -2152,6 +2152,11 @@ www.aznude.com##.native-footer-mobile
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
+www.youtube.com###sponsor-button
+www.youtube.com###subscribe-button > .ytd-watch-metadata.style-scope
+www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(2)
+www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(3)
+www.youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:nth-of-type(3)
 x.com##.r-12vffkv.r-13awgt0.css-g5y9jx > .r-ipm5af.r-u8s1d.r-1d2f490.r-zchlnj
 x.com##.r-13qz1uu.r-18jm5s1.r-axxi2z.r-dkhcqf.r-u8s1d.r-633pao.css-g5y9jx
 youtube.com##*:style(border-radius: 0 !important)
