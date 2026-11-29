@@ -191,6 +191,7 @@
 ||bing.com^
 ||bingads.com^
 ||biocatch.com^
+||bioporno.com^
 ||blackrock.com^
 ||blackrockinvestmentinstitute.com^
 ||blaze.today^
@@ -243,6 +244,7 @@
 ||cdn.twinrdengine.com^
 ||cdn77.com/analytics^
 ||celebjihad.live^
+||celebmakerai.com^
 ||celebricunt.com^
 ||celebrityzoom.com^
 ||cellebrite.com^
@@ -271,6 +273,7 @@
 ||clientjs.org^
 ||clothoff.app^
 ||cmonbae.com^
+||codegpt.co^
 ||cognyte.com^
 ||coin-hive.com^
 ||coinhive.com^
@@ -335,6 +338,7 @@
 ||erikalust.com^
 ||erofights.com^
 ||erosgen.com^
+||ersties.com^
 ||es.faperoni.chat^
 ||escortsites.org^
 ||eunow4u.com^
@@ -575,6 +579,7 @@
 ||media.net^
 ||medialab.la^
 ||mediamath.com^
+||mediaworks.hu^
 ||mega-traffic.com^
 ||mencelebrities.com^
 ||meta.com/facebookbot^
@@ -663,6 +668,7 @@
 ||perplexitybot.com^
 ||pervarchive.com^
 ||phallomax.com^
+||pineapplesupport.org^
 ||ping.chartbeat.net^
 ||pixel.facebook.com^
 ||pixel.tiktok.com^
@@ -714,6 +720,7 @@
 ||pub4164.zbuef^
 ||pubmatic.com^
 ||pulsepoint.com^
+||purelove.chat^
 ||puretaboo.com^
 ||qufolima.com^
 ||quillbot.com^
@@ -823,9 +830,11 @@
 ||storygize.net^
 ||stuffserve.me^
 ||subwaysurfersapkworld.com^
+||sultrai.com^
 ||supercent.io^
 ||supernova.to^
 ||swapperai.com^
+||swapshoot.com^
 ||swissadserver.ch^
 ||syndication.exoclick.com^
 ||taboola.com^
@@ -833,7 +842,6 @@
 ||talkie-ai.com^
 ||tango.me^
 ||tapad.com^
-||tckcandy.com^
 ||teads.tv^
 ||teamskeet.com^
 ||teamskeet2.com^
@@ -891,7 +899,6 @@
 ||tv21macedonia.xyz^
 ||tvpage.com^
 ||twinrdengine.com^
-||twinred.com^
 ||typingdna.com^
 ||uberhorny.com^
 ||ucweb.com^
@@ -995,6 +1002,7 @@
 ||xujangram.com^
 ||xxx-tracker.com^
 ||yaahlan.fun^
+||yanero.chat^
 ||yapacams.com^
 ||yastatic.net^
 ||ybbp.us^
