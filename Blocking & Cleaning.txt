@@ -280,6 +280,7 @@
 ||coinhive.com^
 ||cointraffic.com^
 ||coinzilla.com^
+||collab.land^
 ||comatozze.com^
 ||comatozze.net^
 ||comscore.com^
@@ -622,6 +623,7 @@
 ||neustar.biz^
 ||nevadaescorts.us^
 ||newrelic.com^
+||news.google.com^
 ||newsdaily.fun^
 ||nfbusty.com^
 ||nice.com^
