@@ -453,7 +453,6 @@
 ||golovehub.com^
 ||goodle.com^
 ||googleads.g.doubleclick.net^
-||googlesyndication.com^
 ||googleusercontent.com^
 ||gptgirlfriend.online^
 ||graph.facebook.com^
