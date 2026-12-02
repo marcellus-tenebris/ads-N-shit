@@ -157,6 +157,7 @@
 ||atinternet.com^
 ||atonads.me^
 ||auction.unityads.unity3d.com^
+||authoritymedia.com^
 ||avantlink.com^
 ||avrevenue.com^
 ||awempire.com^
@@ -462,7 +463,6 @@
 ||guidepaparazzisurface.com^
 ||gukahdbam.com^
 ||gunsofglorygame.com^
-||hagezi.com^
 ||happyleafmotion.com^
 ||hashcounts.com^
 ||heap.io^
@@ -583,6 +583,7 @@
 ||mediamath.com^
 ||mediaworks.hu^
 ||mega-traffic.com^
+||memberful.com^
 ||mencelebrities.com^
 ||meta.com/facebookbot^
 ||meta.com^
@@ -602,6 +603,8 @@
 ||mobvista.com^
 ||monatglobal.com^
 ||monetag.com^
+||morpheapk.com^
+||morpheapp.net^
 ||mouseflow.com^
 ||mouseflow.de^
 ||mrskin.com^
@@ -742,6 +745,7 @@
 ||refpa39407.com^
 ||reoxidizedkenchescyaneous.forum^
 ||reporo.net^
+||revancedmanager.app^
 ||revcontent.com^
 ||rgcams.com^
 ||richrelevance.com^
@@ -1191,9 +1195,6 @@ $removeparam=yclid
 ||paypalobjects.com/*/analytics.js$script,third-party
 ||unpkg.com/fingerprintjs$script,third-party
 !
-||aax.amazon-adsystem.com^$domain=imdb.com
-||amazon-adsystem.com^$domain=imdb.com
-||analytics.google.com^$domain=imdb.com|letterboxd.com|serializd.com
 ||api.segment.io^$domain=letterboxd.com
 ||api.segment.io^$domain=serializd.com
 ||browser-intake-datadoghq.com^$domain=openai.com
@@ -1202,7 +1203,6 @@ $removeparam=yclid
 ||hotjar.com^$domain=imdb.com|letterboxd.com|serializd.com
 ||sentry.io^$domain=letterboxd.com|serializd.com
 ||static.cloudflareinsights.com^$domain=openai.com
-||www.google-analytics.com^$domain=imdb.com|letterboxd.com|serializd.com
 !
 ||collector-*.perimeterx.net^$third-party
 ||constantcontact.com/track/*$third-party
@@ -2015,12 +2015,12 @@ $removeparam=yclid
 ||watchseries.*/assets/img/00833cdc9f0b.webp$image
 ||xmissy.nl/*/adfiles/*$image
 !
-||google.com^$domain=reddit.com|videa.hu
-!
 @@||.ai^$domain=claude.ai
 @@||googleusercontent.com^$domain=youtube.com
 @@||gravatar.com^$domain=letterboxd.com
 @@||jsdelivr.net^$domain=fawesome.tv
+!
+||google.com^$domain=chatgpt.com|reddit.com|videa.hu
 !
 ###ad_popup
 ###adinhead
