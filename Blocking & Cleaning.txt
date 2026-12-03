@@ -108,6 +108,7 @@
 ||ajax.googleapis.com^
 ||akamaihd.net/analytics^
 ||alameed.com^
+||alhakekanet.net^
 ||alibaba.com^
 ||alicdn.com^
 ||alimama.com^
@@ -204,6 +205,7 @@
 ||boeing.com^
 ||bongacams.com^
 ||bootstrapcdn.com/analytics^
+||bootstrapcdn.com^
 ||branch.io^
 ||braze.eu^
 ||brazzers.com^
@@ -265,6 +267,7 @@
 ||chromestore.store^
 ||chromestore.us
 ||cia.gov^
+||cimalight.co^
 ||cj.com^
 ||cleantalk.org^
 ||clearbit.com^
@@ -789,6 +792,7 @@
 ||sexflirtbox.com^
 ||sexvr.com^
 ||sexyhub.com^
+||sexymeet.tv^
 ||shag.co.uk^
 ||shag.co^
 ||shag.com^
@@ -970,6 +974,7 @@
 ||watson.telemetry.microsoft.com^
 ||wayfair.co^
 ||wayfair.com^
+||waystomeet.com^
 ||wd.adcolony.com^
 ||weather-analytics-events.apple.com^
 ||webminepool.com^
@@ -1023,7 +1028,6 @@
 ||yt.psee.ly^
 ||yt.psee^
 ||zazufi.com^
-||zbuef.online^
 ||zdassets.com^
 ||zemanta.com^
 ||zendesk.com^
