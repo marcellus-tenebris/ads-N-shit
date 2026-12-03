@@ -612,6 +612,7 @@
 ||mouseflow.de^
 ||mrskin.com^
 ||my.com^
+||mybirds.org^
 ||mydreamcompanion.com^
 ||myeroblog.com^
 ||myheritage.com^
@@ -622,6 +623,7 @@
 ||nativo.com^
 ||nelvoroq.com^
 ||neo4j.com^
+||netlify.app^
 ||netnesspb.com^
 ||netnut.io^
 ||networkpb.com^
@@ -852,6 +854,7 @@
 ||syndication.exoclick.com^
 ||taboola.com^
 ||tags.bluekai.com^
+||tailwindcss.com^
 ||talkie-ai.com^
 ||tango.me^
 ||tapad.com^
@@ -929,6 +932,7 @@
 ||undressherapp.org^
 ||unity.com^
 ||unity3d.com^
+||unpkg.com^
 ||updatestar.com^
 ||us.i.posthog.com^
 ||use.fontawesome.com^
@@ -2158,6 +2162,7 @@ www.apkmirror.com##div.listWidget:nth-of-type(3)
 www.apkmirror.com##div.p-relative.listWidget:nth-of-type(6)
 www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
+www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
