@@ -1,4 +1,4 @@
-! Title: Blocking & Cleaning
+! Title: 🧴 Shampoozy
 ! Homepage: https://github.com/marcellus-tenebris/ads-N-shit/tree/main 
 ! License: https://github.com/marcellus-tenebris/ads-N-shit/blob/main/LICENSE
 ! Expires: 2 hour
@@ -37,13 +37,13 @@
 ||adjust.net.in^
 ||adk2x.com^
 ||adl.org^
+||adminex.fetishpapa.com^
 ||adminex.pornoxo.com^
 ||adnium.com^
 ||adnx.de^
 ||adobe.com^
 ||adobedc.net^
 ||adobedtm.com^
-||adplsr.com^
 ||ads-api.tiktok.com^
 ||ads-api.twitter.com^
 ||ads-sg.tiktok.com^
@@ -93,9 +93,11 @@
 ||af-ad-services.com^
 ||affluent.io^
 ||afs.googlesyndication.com^
+||ageverif.com^
 ||ai.meta.com^
 ||aiangels.io^
 ||aidude.app^
+||aiformnode.com^
 ||aigirl.one^
 ||ainudegirls.com^
 ||aipac.org^
@@ -194,6 +196,7 @@
 ||bingads.com^
 ||biocatch.com^
 ||bioporno.com^
+||blacked.com^
 ||blackrock.com^
 ||blackrockinvestmentinstitute.com^
 ||blaze.today^
@@ -316,6 +319,7 @@
 ||demandbase.com^
 ||deviantartads.com^
 ||dfrs31kg.com^
+||dickhddaily.com^
 ||diffusedpassionquaking.com^
 ||discord.com/api/science^
 ||discountedporn.com^
@@ -373,6 +377,7 @@
 ||fauxporn.com^
 ||fb.com^
 ||fbi.gov^
+||fetish.show^
 ||fetishes.cam^
 ||fetlife.com^
 ||fi.google.com^
@@ -397,6 +402,7 @@
 ||forbusiness.snapchat.com^
 ||forter.com^
 ||fp.clarity.ms^
+||freakmobmedia.com^
 ||freecamgirl.com^
 ||freecamgirl.net^
 ||freehdcams.xxx^
@@ -540,6 +546,7 @@
 ||krux.com^
 ||krxd.net^
 ||kuaishou.com^
+||kwikylive.com^
 ||labadena.com^
 ||lazybumblebee.com^
 ||lcdn.tsyndicate.com^
@@ -602,7 +609,6 @@
 ||minute.media^
 ||miro.com/api/analytics^
 ||mixpanel.com^
-||mjedge.net^
 ||moat.com^
 ||moatads.com^
 ||mobvista.com^
@@ -984,6 +990,7 @@
 ||waystomeet.com^
 ||wd.adcolony.com^
 ||weather-analytics-events.apple.com^
+||webcamgirls.chat^
 ||webminepool.com^
 ||webview.unityads.unity3d.com^
 ||webz.io^
@@ -1801,10 +1808,9 @@ $removeparam=yclid
 ||youtube.com^$removeparam=si
 ||youtube.com^$removeparam=ucbcb
 !
-||*/RTA*.*
-||*/pornlynx-icon.*
-||*/rta.*
-||*/rtalabel.*
+||*RTA*
+||*rta*
+||*rtalabel*
 !
 ||juicyvid.com/ads/*.$subdocument
 !
@@ -1847,6 +1853,7 @@ $removeparam=yclid
 ###cookie-wall-short
 ###disclaimer_background
 ###geo-flag-wrap
+###js-chat-bubble
 ##.CookieConsent_banner__V5vCp
 ##.ad
 ##.ad-bottom-holder.ad-zone
