@@ -148,7 +148,6 @@
 ||arabclicks.com^
 ||arabicads.com^
 ||arkoselabs.com^
-||as.fontheader.com^
 ||asana.com/api/1.0/track^
 ||ashemaletube.com^
 ||ashleymadison.com^
@@ -1235,12 +1234,9 @@ $removeparam=yclid
 ||www.facebook.com/tr^$third-party
 !
 ||analytics-sg.tiktok.com^$third-party
-||books-analytics-events.apple.com^$third-party
 ||browser.sentry-cdn.com^$third-party
 ||business-api.tiktok.com^$third-party
-||c.bing.com^$third-party
 ||cdn-widgetsrepository.yotpo.com^$third-party
-||cdn.gigya.com^$third-party
 ||cdn.lr-ingest.io^$third-party
 ||cdn.mxpnl.com^$third-party
 ||cdn.pendo.io^$third-party
@@ -1254,10 +1250,6 @@ $removeparam=yclid
 ||client.perimeterx.net^$third-party
 ||config.unityads.unity3d.com^$third-party
 ||connect.facebook.net^$third-party
-||data.ads.oppomobile.com^$third-party
-||data.mistat.india.xiaomi.com^$third-party
-||data.mistat.rus.xiaomi.com^$third-party
-||data.mistat.xiaomi.com^$third-party
 ||eu.i.posthog.com^$third-party
 ||events.appsflyer.com^$third-party
 ||events.openai.com^$third-party
@@ -1392,7 +1384,6 @@ $removeparam=yclid
 ||friendfindernetworks.com^$third-party
 ||funcaptcha.com^$third-party
 ||gainsight.com^$third-party
-||gemini.yahoo.com^$third-party
 ||genesys.com^$third-party
 ||geolocation-db.com^$third-party
 ||gigya-api.com^$third-party
@@ -1833,8 +1824,9 @@ $removeparam=yclid
 ||youtube.com^$removeparam=si
 ||youtube.com^$removeparam=ucbcb
 !
+||*/RTA*.*
 ||*/pornlynx-icon.*
-||*/rta*/.*
+||*/rta.*
 ||*/rtalabel.*
 !
 ||juicyvid.com/ads/*.$subdocument
@@ -1868,7 +1860,7 @@ $removeparam=yclid
 @@||googleusercontent.com^$domain=youtube.com
 @@||gravatar.com^$domain=letterboxd.com
 !
-||google.com^$domain=chatgpt.com|reddit.com|videa.hu
+||google.com^$domain=chatgpt.com|reddit.com|videa.hu|youtube.com
 !
 ###ad_popup
 ###adinhead
@@ -1878,6 +1870,7 @@ $removeparam=yclid
 ###cookie-wall-short
 ###disclaimer_background
 ###geo-flag-wrap
+##.CookieConsent_banner__V5vCp
 ##.ad
 ##.ad-bottom-holder.ad-zone
 ##.ad-container
@@ -1892,6 +1885,7 @@ $removeparam=yclid
 ##.age-gate
 ##.ai-prompt
 ##.ai-suggestion
+##.ai.button_fav
 ##.announcement
 ##.app-download-banner
 ##.aside-avd-wrap
@@ -1953,6 +1947,7 @@ $removeparam=yclid
 ##.sponsor__info
 ##.sponsored
 ##.spot-live-cam.thumb
+##.spot-live-cam.thumb-main
 ##.sticky-banner
 ##.sticky-footer
 ##.sticky-header
