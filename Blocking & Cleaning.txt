@@ -1808,11 +1808,11 @@ $removeparam=yclid
 ||youtube.com^$removeparam=si
 ||youtube.com^$removeparam=ucbcb
 !
-||*RTA*
-||*rta*
-||*rtalabel*
+||*RTA*$image
+||*rta*$image
+||*rtalabel*$image
 !
-||juicyvid.com/ads/*.$subdocument
+||juicyvid.com/ads/*$subdocument
 !
 ||vxf3db5.cachefly.net/*.mp4$media
 ||www.fapnado.com/ads/*$media
