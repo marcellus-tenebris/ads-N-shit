@@ -79,6 +79,7 @@
 ||adultentertainmentads.com^
 ||adultforce.com^
 ||adultfriendfinder.com^
+||adultinteractivechat.net^
 ||adultnext.com^
 ||adulttime.com^
 ||adverti.com^
@@ -530,7 +531,6 @@
 ||jsdelivr.net^
 ||jsecoin.com^
 ||juicyads.com^
-||juicyads.in^
 ||juicyads.me^
 ||juneworewyjyna.com^
 ||justaisha.com^
@@ -626,6 +626,7 @@
 ||myheritage.com^
 ||mylf.com^
 ||mylfdom.com^
+||mysexgames.com^
 ||n2j9y0x0.bxcdn.net^
 ||naswup.com^
 ||nativo.com^
@@ -752,6 +753,7 @@
 ||rambler.ru^
 ||rawsrc.org^
 ||razdevai.com^
+||realdeepfakes.to^
 ||realitykings.com^
 ||reasedoper.pw^
 ||redgifs.ai^
@@ -1983,6 +1985,7 @@ www.apkmirror.com##div.p-relative.listWidget:nth-of-type(6)
 www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
+www.reddit.com###mosaic-pdp-feed
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
