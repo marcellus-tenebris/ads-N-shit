@@ -536,6 +536,7 @@
 ||justaisha.com^
 ||justservingfiles.net^
 ||jwplatform.com/analytics^
+||jyjt.video^
 ||katybigcherry.com^
 ||kctag.net^
 ||kickoffo.site^
@@ -782,7 +783,6 @@
 ||s.imdb.com/ref=*
 ||s.pemsrv.com^
 ||s.zline0.com^
-||s1q2105.com^
 ||samsami.online^
 ||savedvids.com^
 ||savina_oficial.com^
