@@ -467,7 +467,6 @@
 ||goodle.com^
 ||googleads.g.doubleclick.net^
 ||googleusercontent.com^
-||gptgirlfriend.online^
 ||graph.facebook.com^
 ||gravatar.com^
 ||growcdnssedge.com^
@@ -566,6 +565,7 @@
 ||liveramp.io^
 ||lockheedmartin.com^
 ||london-prive.co.uk^
+||loritrainingstate.com^
 ||lotame.com^
 ||lovender.net^
 ||lovescape.com^
@@ -705,6 +705,7 @@
 ||popcash.net^
 ||poperblocker.com^
 ||porn-download.org^
+||porn42.com^
 ||porn4fap.com^
 ||pornabc.com^
 ||porncreate.app^
@@ -1044,6 +1045,7 @@
 ||zazufi.com^
 ||zdassets.com^
 ||zemanta.com^
+||zencdn.net^
 ||zendesk.com^
 ||zeotap.com^
 ||zergnet.com^
