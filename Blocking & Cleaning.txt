@@ -216,6 +216,7 @@
 ||brightcove.com/analytics^
 ||browser-intake-datadoghq.com^
 ||bulecams.com^
+||bunny.net^
 ||bunnyranch.com^
 ||business.facebook.com^
 ||business.google.com^
@@ -312,6 +313,7 @@
 ||cumeroplay.com^
 ||cuteboyfriend.top^
 ||dancingbear.com^
+||darkegy.cam^
 ||datalogix.com^
 ||deepai.org^
 ||deepmind.google^
@@ -394,6 +396,7 @@
 ||fling.com^
 ||flirtify.cash^
 ||flirtify.com^
+||flirtygf.com^
 ||flixcdn.com^
 ||flock.co^
 ||flock.com^
@@ -751,6 +754,7 @@
 ||qwerty24.net^
 ||rabbitscams.sex^
 ||radware.com^
+||raed.net^
 ||rambler.ru^
 ||rawsrc.org^
 ||razdevai.com^
@@ -803,6 +807,7 @@
 ||sex.tok^
 ||sexcamgold.com^
 ||sexflirtbox.com^
+||sexlikereal.com^
 ||sexvr.com^
 ||sexyhub.com^
 ||sexymeet.tv^
@@ -822,6 +827,7 @@
 ||sivycafybemude.com^
 ||sizmek.com^
 ||skimlinks.com^
+||skyvora.app^
 ||slack.com/beacon^
 ||sloppy67.com^
 ||smartadserver.com^
@@ -1811,10 +1817,6 @@ $removeparam=yclid
 ||youtube.com^$removeparam=rco
 ||youtube.com^$removeparam=si
 ||youtube.com^$removeparam=ucbcb
-!
-||*RTA*$image
-||*rta*$image
-||*rtalabel*$image
 !
 ||juicyvid.com/ads/*$subdocument
 !
