@@ -312,6 +312,7 @@
 ||cumcoming.com^
 ||cumeroplay.com^
 ||cuteboyfriend.top^
+||czechcasting.com^
 ||dancingbear.com^
 ||darkegy.cam^
 ||datalogix.com^
@@ -330,7 +331,6 @@
 ||disqus.com^
 ||donaldjtrump.com^
 ||doppiocdn.com^
-||doubleclick.net^
 ||doubleverify.com^
 ||downloadkeeper.com^
 ||downloadrr.com^
@@ -545,6 +545,7 @@
 ||kickoffo.site^
 ||kink.com^
 ||kinkedai.com^
+||kisslater.com^
 ||kount.com^
 ||krux.com^
 ||krxd.net^
@@ -1849,7 +1850,7 @@ $removeparam=yclid
 @@||googleusercontent.com^$domain=drive.google.com|youtube.com
 @@||gravatar.com^$domain=letterboxd.com
 !
-||google.com^$domain=chatgpt.com|reddit.com|videa.hu
+||google.com^$domain=chatgpt.com|reddit.com|videa.hu|youtube.com
 !
 ###ad_popup
 ###adinhead
