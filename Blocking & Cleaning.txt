@@ -1850,7 +1850,7 @@ $removeparam=yclid
 @@||googleusercontent.com^$domain=drive.google.com|youtube.com
 @@||gravatar.com^$domain=letterboxd.com
 !
-||google.com^$domain=chatgpt.com|reddit.com|videa.hu|youtube.com
+||google.com^$domain=chatgpt.com|reddit.com|videa.hu
 !
 ###ad_popup
 ###adinhead
