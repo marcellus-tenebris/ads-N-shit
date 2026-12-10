@@ -170,6 +170,7 @@
 ||aznude.pics^
 ||aznudelive.com^
 ||aztube.com^
+||backroomcastingcouch.com^
 ||baidu.com^
 ||bakestubborn.com^
 ||bang.com^
@@ -319,6 +320,7 @@
 ||deepai.org^
 ||deepmind.google^
 ||deepnsfw.app^
+||delight-vr.com^
 ||deliver.ptgncdn.com^
 ||demandbase.com^
 ||deviantartads.com^
@@ -521,7 +523,6 @@
 ||ixigua.com^
 ||jacquieetmicheltv.net^
 ||jasonsavard.com^
-||javhd-trk.com^
 ||javhdporn.live^
 ||javmit.com^
 ||jerkmate.com^
@@ -928,6 +929,7 @@
 ||trwl1.com^
 ||tsthots.com^
 ||tubepartnership.com^
+||tubeprofit.com^
 ||tubetraffic.com^
 ||tugpass.com^
 ||tune.com^
@@ -1045,6 +1047,7 @@
 ||yastatic.net^
 ||ybbp.us^
 ||yieldmo.com^
+||ylmcash.com^
 ||yotpo-images.com^
 ||yotpo.com^
 ||youpornlist.com^
@@ -1820,10 +1823,13 @@ $removeparam=yclid
 ||youtube.com^$removeparam=ucbcb
 !
 ||juicyvid.com/ads/*$subdocument
+||www.winporn.com/*ads*$subdocument
 !
 ||vxf3db5.cachefly.net/*.mp4$media
 ||www.fapnado.com/ads/*$media
 ||x-x-x.tube/*/spicy-box.*$media
+!
+||*/rta*.*$image
 !
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
 ||aznude.com/*.ico$image
@@ -1837,12 +1843,10 @@ $removeparam=yclid
 ||fapello.com/assets/images/welcomebar*.png$image
 ||gstatic.com/youtube/img/promos/$image
 ||i.bgicdn.com/live/*$image
-||serializd.com/images/*.svg$image
+||mjedge.net/*.svg$image
 ||static.xhpingcdn.com/*/flags/*$image
 ||temp-mail.org/*$image
-||wallpaperaccess.com/ig.png$image
-||wallpaperaccess.com/tw.png$image
-||watchseries.*/assets/img/00833cdc9f0b.webp$image
+||www.megatube.xxx/*.js$image
 ||xmissy.nl/*/adfiles/*$image
 !
 @@||.ai^$domain=claude.ai
@@ -1852,6 +1856,7 @@ $removeparam=yclid
 !
 ||google.com^$domain=chatgpt.com|reddit.com|videa.hu
 !
+###abmessage
 ###ad_popup
 ###adinhead
 ###ag-cookiebar
@@ -1994,6 +1999,7 @@ www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
 www.youtube.com###sponsor-button
 www.youtube.com###subscribe-button > .ytd-watch-metadata.style-scope
+www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(2)
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(3)
 www.youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:nth-of-type(3)
@@ -2002,6 +2008,7 @@ x.com##.r-13qz1uu.r-18jm5s1.r-axxi2z.r-dkhcqf.r-u8s1d.r-633pao.css-g5y9jx
 youtube.com##*:style(border-radius: 0 !important)
 youtube.com##.ytp-autonav-toggle-button, .ytp-autonav-toggle-button::after:style(border-radius: 50% !important)
 youtube.com##.ytp-button, .ytp-play-button, .ytp-volume-area, .ytp-subtitles-button, .ytp-settings-button, .ytp-size-button, .ytp-fullscreen-button:style(border-radius: 99px !important)
+youtube.com##.ytp-popup-content .ytp-panel-menu .ytp-menuitem:has(> .ytp-menuitem-icon > svg > path[d^="M12.33 1.00C12.22 1.00 12.11 1.00 12 1C5.92 1 1 5.92 1 12C1 18.07 5.92 23 12 23C13.90 23.00"])
 youtube.com##.ytp-progress-bar-container, .ytp-progress-bar, .ytp-chapters-container, .ytp-chapter-hover-container, .ytp-progress-list, .ytp-play-progress, .ytp-load-progress, .ytp-hover-progress, .ytp-scrubber-container, .ytp-scrubber-button:style(border-radius: 99px !important)
 youtube.com##.ytp-spinner, .ytp-spinner-container, .ytp-spinner-circle, .ytp-spinner-svg, tp-yt-paper-spinner, tp-yt-paper-spinner *:style(border-radius: 50% !important)
 youtube.com##.ytp-time-wrapper, .ytp-time-display, .ytp-chapter-container, .ytp-chapter-title, button.ytp-chapter-title, .ytp-chapter-title-content, .ytp-autonav-toggle-button-container:style(border-radius: 99px !important)
