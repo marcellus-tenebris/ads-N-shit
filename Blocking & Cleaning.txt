@@ -6,6 +6,7 @@
 ||1000fapvids.com^
 ||11oysters.com^
 ||1passforallsites.com^
+||1xlite-65453.pro^
 ||4dsply.com^
 ||4kwallpapers.top^
 ||6sense.com^
@@ -1866,6 +1867,7 @@ $removeparam=yclid
 ###disclaimer_background
 ###geo-flag-wrap
 ###js-chat-bubble
+###modal-premium
 ##.CookieConsent_banner__V5vCp
 ##.ad
 ##.ad-bottom-holder.ad-zone
@@ -1914,6 +1916,8 @@ $removeparam=yclid
 ##.fq-sponsored-strip
 ##.gdpr-consent
 ##.geo-gate
+##.gncams.nav-cams
+##.gngames.nav-play-sex-games
 ##.header-ai-porn.item
 ##.header-preference-hint.preference-hint.straight.hint-dbf50
 ##.header_premium_bar
@@ -1951,6 +1955,7 @@ $removeparam=yclid
 ##.survey-popup
 ##.tracking-consent-popup
 ##.v2-pause-ad-open
+##.v5-cookie-notice
 ##.video-archive-ad
 ##app-age-verification
 ##div#status-bubble
