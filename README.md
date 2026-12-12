@@ -9,6 +9,3 @@ No warranty or support is provided.
 ## Usage
 You are welcome to use, modify, and redistribute this list.
 It is public primarily to allow automatic updates across my own devices, but anyone is free to use it.
-
-## License
-Licensed under GNU GPL-3.0-or-later.
