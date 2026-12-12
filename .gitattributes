@@ -1,2 +1,2 @@
-/*.txt linguist-language=adblock linguist-detectable
 * text=auto eol=lf
+*.txt linguist-language=Adblock-Filter-List linguist-detectable

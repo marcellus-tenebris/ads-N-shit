@@ -3,7 +3,6 @@
 ! License: https://github.com/marcellus-tenebris/ads-N-shit/blob/main/LICENSE
 ! Expires: 2 hour
 !
-||quickchart.io^
 ||1000fapvids.com^
 ||11oysters.com^
 ||1passforallsites.com^
@@ -753,6 +752,7 @@
 ||purelove.chat^
 ||puretaboo.com^
 ||qufolima.com^
+||quickchart.io^
 ||quickearnmax.com^
 ||quillbot.com^
 ||qwerty24.net^
