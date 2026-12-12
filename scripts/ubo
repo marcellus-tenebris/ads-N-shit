@@ -1,6 +1,6 @@
 #!/bin/bash
 
-file=~/Personal/"uBlock Origin"/ubo.txt
+file=~/Projects/ads-N-shit/filters/shampoozy.txt
 
 LC_ALL=C awk '
 function flush(    cmd) {
