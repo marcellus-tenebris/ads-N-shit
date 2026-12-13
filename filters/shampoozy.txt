@@ -3,18 +3,6 @@
 ! License: https://github.com/marcellus-tenebris/ads-N-shit/blob/main/LICENSE
 ! Expires: 2 hour
 !
-||al-tayabat.com^
-||mytayibat.com^
-||mytayyibat.com^
-||badiltech.com^
-||tayibat.online^
-||mytayibat.com^
-||altayebaat.app^
-||altayebaat.com^
-||tayibat.org^
-||tayibat.app^
-||vrocks.net^
-||camsparty.com^
 ||1000fapvids.com^
 ||11oysters.com^
 ||1passforallsites.com^
@@ -123,6 +111,7 @@
 ||aistudio.instagram.com^
 ||ajax.googleapis.com^
 ||akamaihd.net/analytics^
+||al-tayabat.com^
 ||alameed.com^
 ||alhakekanet.net^
 ||alibaba.com^
@@ -130,6 +119,8 @@
 ||alimama.com^
 ||allot.com^
 ||alphabet.com^
+||altayebaat.app^
+||altayebaat.com^
 ||amateur-couples.com^
 ||amatporn.com^
 ||amazon-adsystem.com^
@@ -184,6 +175,7 @@
 ||aznudelive.com^
 ||aztube.com^
 ||backroomcastingcouch.com^
+||badiltech.com^
 ||baidu.com^
 ||bakestubborn.com^
 ||bang.com^
@@ -252,6 +244,7 @@
 ||camsoda.ai^
 ||camsoda.com^
 ||camsoda.webcam^
+||camsparty.com^
 ||candiru.com^
 ||candyai.com^
 ||candyai.love^
@@ -648,6 +641,8 @@
 ||mylf.com^
 ||mylfdom.com^
 ||mysexgames.com^
+||mytayibat.com^
+||mytayyibat.com^
 ||n2j9y0x0.bxcdn.net^
 ||naswup.com^
 ||nativo.com^
@@ -894,6 +889,9 @@
 ||talkie-ai.com^
 ||tango.me^
 ||tapad.com^
+||tayibat.app^
+||tayibat.online^
+||tayibat.org^
 ||teads.tv^
 ||teamskeet.com^
 ||teamskeet2.com^
@@ -1005,6 +1003,7 @@
 ||voidlinux.eu^
 ||voodoo.io^
 ||vortex.data.microsoft.com^
+||vrocks.net^
 ||vrporn.com^
 ||vwo.com^
 ||vxf3d.cachefly.net^
