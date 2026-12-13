@@ -123,7 +123,6 @@
 ||altayebaat.com^
 ||amateur-couples.com^
 ||amatporn.com^
-||amazon-adsystem.com^
 ||amdocs.com^
 ||amplifo.com^
 ||amplitude.com^
@@ -149,6 +148,7 @@
 ||appcues.com^
 ||appmetrica.yandex.ru^
 ||appnexus.com^
+||apps.wix.com^
 ||appsflyer-service.com^
 ||appsflyer.com.akadns.net^
 ||appsflyer.com^
@@ -602,6 +602,7 @@
 ||maxai.live^
 ||maxai.net^
 ||maxai.org^
+||maxcdn.bootstrapcdn.com^
 ||mbaretimes.com^
 ||media.net^
 ||medialab.la^
@@ -610,6 +611,7 @@
 ||mega-traffic.com^
 ||memberful.com^
 ||mencelebrities.com^
+||messages.deviantart.net^
 ||meta.com/facebookbot^
 ||meta.com^
 ||metetes.com^
@@ -1992,6 +1994,7 @@ serializd.com,www.apkmirror.com##.footer
 store.kde.org,www.gnome-look.org##.container-wide.footer
 !
 f-droid.org##.site-footer
+instagram.com##*:style(animation: none !important; transition: none !important;)
 letterboxd.com##*:not(.avatar *):not(.avatar):not(.attribution *):not(.attribution):style(border-radius: 0 !important)
 letterboxd.com##.film-news.section-margin
 letterboxd.com##.js-hide-in-app.js-page-footer.page-footer
