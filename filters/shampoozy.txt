@@ -437,6 +437,7 @@
 ||gaya-sa.org^
 ||gayads.biz^
 ||gayalarab.net^
+||gaybodyblog.com^
 ||gayck.com^
 ||gaydesirexhub.com^
 ||gaymaletube.com^
@@ -1851,7 +1852,6 @@ $removeparam=yclid
 !
 ||*/rta*.*$image
 !
-||www.pictoa.com/img/messenger*$image
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
 ||aznude.com/*.ico$image
 ||azrating.com/*.gif$image
@@ -1868,6 +1868,7 @@ $removeparam=yclid
 ||static.xhpingcdn.com/*/flags/*$image
 ||temp-mail.org/*$image
 ||www.megatube.xxx/*.js$image
+||www.pictoa.com/img/messenger*$image
 ||xmissy.nl/*/adfiles/*$image
 !
 @@||.ai^$domain=claude.ai
