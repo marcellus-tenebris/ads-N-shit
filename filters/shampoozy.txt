@@ -1851,6 +1851,7 @@ $removeparam=yclid
 !
 ||*/rta*.*$image
 !
+||www.pictoa.com/img/messenger*$image
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
 ||aznude.com/*.ico$image
 ||azrating.com/*.gif$image
