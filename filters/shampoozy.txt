@@ -1986,11 +1986,6 @@
 ##div#status-bubble
 ##div.dh-ad-box
 !
-abbdsm.com##+js(set-cookie, _agev, 1)
-abebony.com##+js(set-cookie, _agev, 1)
-abjav.com##+js(set-cookie, _agev, 1)
-ablesbian.com##+js(set-cookie, _agev, 1)
-abmilf.com##+js(set-cookie, _agev, 1)
 www.youtube.com##+js(nano-stb, resolve(1), *, 0.001)
 www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.ab_pl_man, false)
 www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_enable_ab_rsp_cl, false)
