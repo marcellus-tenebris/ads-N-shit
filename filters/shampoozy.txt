@@ -348,6 +348,7 @@
 ||dscgirls.live^
 ||dudeai.click^
 ||dune.com/api/analytics^
+||e.deviantart.net^
 ||earthcleaner.cc^
 ||egydead.app^
 ||egydead.yachts^
@@ -538,6 +539,7 @@
 ||joyup-cloud.com^
 ||jpmorganchase.com^
 ||js.ad-score.com^
+||js.stripe.com^
 ||jsdelivr.net^
 ||jsecoin.com^
 ||juicyads.com^
