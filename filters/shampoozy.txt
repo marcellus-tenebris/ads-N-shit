@@ -42,6 +42,7 @@
 ||adminex.pornoxo.com^
 ||adnium.com^
 ||adnx.de^
+||adnxs.com^
 ||adobe.com^
 ||adobedc.net^
 ||adobedtm.com^
@@ -363,7 +364,6 @@
 ||erosgen.com^
 ||eroticbeauty.com^
 ||ersties.com^
-||es.faperoni.chat^
 ||escortsites.org^
 ||eunow4u.com^
 ||everesttech.net^
@@ -379,7 +379,6 @@
 ||fact.com^
 ||familystrokes.com^
 ||fantecio.com^
-||faperoni.chat^
 ||faphouse.com^
 ||faphouse1.com^
 ||faphouse4k.com^
@@ -420,7 +419,6 @@
 ||freecamgirl.net^
 ||freehdcams.xxx^
 ||freehentaistream.com^
-||fucker.chat^
 ||fucklocal.com^
 ||fullstory.com^
 ||fullstory.net^
@@ -470,7 +468,6 @@
 ||go.gsrv^
 ||go.mavrtracktor.com^
 ||go.neo4j.com^
-||go.pornpics.chat^
 ||go.traff-1.com^
 ||go.xliiirdr.com^
 ||go.xxx-tracker.com^
@@ -549,6 +546,7 @@
 ||justservingfiles.net^
 ||jwplatform.com/analytics^
 ||jyjt.video^
+||kasuvio.com^
 ||katybigcherry.com^
 ||kctag.net^
 ||kickoffo.site^
@@ -762,7 +760,6 @@
 ||pub4164.zbuef^
 ||pubmatic.com^
 ||pulsepoint.com^
-||purelove.chat^
 ||puretaboo.com^
 ||qufolima.com^
 ||quickchart.io^
@@ -890,6 +887,7 @@
 ||swapshoot.com^
 ||swissadserver.ch^
 ||syndication.exoclick.com^
+||t.yesvids.com^
 ||taboola.com^
 ||tags.bluekai.com^
 ||tailwindcss.com^
@@ -904,6 +902,7 @@
 ||teamskeet2.com^
 ||techpump.com^
 ||techs4arab.com^
+||teensexmovs.com^
 ||telegram.com^
 ||telemetry.dropbox.com^
 ||telemetry.mozilla.org^
@@ -1025,7 +1024,6 @@
 ||waystomeet.com^
 ||wd.adcolony.com^
 ||weather-analytics-events.apple.com^
-||webcamgirls.chat^
 ||webminepool.com^
 ||webview.unityads.unity3d.com^
 ||webz.io^
@@ -1067,7 +1065,6 @@
 ||xujangram.com^
 ||xxx-tracker.com^
 ||yaahlan.fun^
-||yanero.chat^
 ||yapacams.com^
 ||yastatic.net^
 ||ybbp.us^
@@ -1099,6 +1096,7 @@
 ||.ai^
 ||.ar^
 ||.cam^
+||.chat^
 ||.icu^
 ||.il^
 ||.in^
@@ -1380,7 +1378,6 @@
 ||cpmstar.com^$third-party
 ||crashlytics.com^$third-party
 ||creativecdn.com^$third-party
-||crisp.chat^$third-party
 ||crwdcntrl.net^$third-party
 ||datadome.co^$third-party
 ||db-ip.com^$third-party
@@ -1903,6 +1900,7 @@
 ##.ad-ingrid-holder.ad-zone
 ##.ad-placeholder
 ##.ad-sdk-pause-overlay.ad-sdk-overlay
+##.ad-under
 ##.ad-unit__label
 ##.adbox
 ##.ads
@@ -2028,6 +2026,7 @@ www.aznude.com##.native-footer-mobile
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
+www.reddit.com##.h-0.z-1.top-\[var\(--shreddit-header-height\)\].sticky
 www.reddit.com##.xs\:rounded-4.hover\:bg-neutral-background-hover.cursor-pointer.py-md.px-md.my-2xs.gap-md.items-center.isolate.relative.xs\:flex.grid
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
