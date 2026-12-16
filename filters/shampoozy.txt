@@ -343,6 +343,7 @@
 ||downloadrr.com^
 ||dpnode.online^
 ||dragonbyte-tech.com^
+||dreamydolls.com^
 ||dreamyshorts.com^
 ||dscgirls.live^
 ||dudeai.click^
@@ -574,6 +575,7 @@
 ||liveintent.com^
 ||liveramp.com^
 ||liveramp.io^
+||livesexcams9.com^
 ||lockheedmartin.com^
 ||london-prive.co.uk^
 ||loritrainingstate.com^
@@ -903,6 +905,7 @@
 ||telegram.com^
 ||telemetry.dropbox.com^
 ||telemetry.mozilla.org^
+||texxxty.com^
 ||thealphaboost.com^
 ||thegay.com^
 ||thejc.com^
@@ -1845,6 +1848,7 @@
 ||juicyvid.com/ads/*$subdocument
 ||www.winporn.com/*ads*$subdocument
 !
+||stream.thepornapi.com/native/*$media
 ||vxf3db5.cachefly.net/*.mp4$media
 ||www.fapnado.com/ads/*$media
 ||x-x-x.tube/*/spicy-box.*$media
@@ -1952,6 +1956,7 @@
 ##.mobile-app-banner
 ##.more-porn-links-menu
 ##.mt-ad-footer_global.mt-ad-slot
+##.native-ad-grid
 ##.newsletter-popup
 ##.nopop.jw-hardlink-btn.jw-custom-btn
 ##.notification-bar
@@ -2020,6 +2025,7 @@ www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
+www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
 www.reddit.com##.xs\:rounded-4.hover\:bg-neutral-background-hover.cursor-pointer.py-md.px-md.my-2xs.gap-md.items-center.isolate.relative.xs\:flex.grid
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
@@ -2034,6 +2040,7 @@ www.youtube.com##ytd-rich-item-renderer:has(.yt-badge-shape__text):has-text(Memb
 www.youtube.com##ytd-rich-item-renderer:has-text(Members only)
 x.com##.r-12vffkv.r-13awgt0.css-g5y9jx > .r-ipm5af.r-u8s1d.r-1d2f490.r-zchlnj
 x.com##.r-13qz1uu.r-18jm5s1.r-axxi2z.r-dkhcqf.r-u8s1d.r-633pao.css-g5y9jx
+x.com##body > .contents
 youtube.com##*:style(border-radius: 0 !important)
 youtube.com##.ytp-autonav-toggle-button, .ytp-autonav-toggle-button::after:style(border-radius: 50% !important)
 youtube.com##.ytp-button, .ytp-play-button, .ytp-volume-area, .ytp-subtitles-button, .ytp-settings-button, .ytp-size-button, .ytp-fullscreen-button:style(border-radius: 99px !important)
