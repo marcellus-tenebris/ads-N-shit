@@ -750,6 +750,7 @@
 ||primis.tech^
 ||privatehost.com^
 ||prizeunlock.top^
+||profile.google.com^
 ||promptchan.com^
 ||propellerads.com^
 ||propellerclick.com^
@@ -808,6 +809,7 @@
 ||sberbank.ru^
 ||sbrf.ru^
 ||screenconnect.com^
+||secure-b.vimeocdn.com^
 ||security.atonads.me^
 ||securitypc.xyz^
 ||seduced.com^
@@ -935,6 +937,7 @@
 ||trafficjunky.net^
 ||trafficjunky.org^
 ||trafficshop.com^
+||transcend-cdn.com^
 ||trc.taboola.com^
 ||trello.com^
 ||trendyporn.com^
