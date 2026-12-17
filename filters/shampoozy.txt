@@ -97,6 +97,7 @@
 ||affluent.io^
 ||afs.googlesyndication.com^
 ||ageverif.com^
+||ahlamontada.com^
 ||ai.meta.com^
 ||aiangels.io^
 ||aidude.app^
@@ -625,6 +626,7 @@
 ||minute.media^
 ||miro.com/api/analytics^
 ||mixpanel.com^
+||mmcdn.com^
 ||moat.com^
 ||moatads.com^
 ||mobvista.com^
@@ -1875,8 +1877,6 @@
 ||*/rta*.*$image
 !
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
-||aznude.com/*.ico$image
-||azrating.com/*.gif$image
 ||cdn.search.brave.com/serp/v3/_app/immutable/assets/waves-bg-bottom-dark.n8eIvPwY.svg$image
 ||cdn77.pornoxo.com/pxo/www/img/fpbg/bg2.webp$image
 ||f-droid.org/assets/download-fdroid-qr_rt62kUMmGMIMhgDgUUWjYefCQjazGqLRlAZ7WOgSSlg=.png$image
@@ -1886,10 +1886,9 @@
 ||fapello.com/assets/images/welcomebar*.png$image
 ||gstatic.com/youtube/img/promos/$image
 ||i.bgicdn.com/live/*$image
-||mjedge.net/*.svg$image
-||static.xhpingcdn.com/*/flags/*$image
 ||temp-mail.org/*$image
 ||www.megatube.xxx/*.js$image
+||www.milftvx.com/lo/$image
 ||www.pictoa.com/img/messenger*$image
 ||xmissy.nl/*/adfiles/*$image
 !
@@ -1900,6 +1899,14 @@
 !
 ||google.com^$domain=chatgpt.com|reddit.com|videa.hu
 ||googleapis.com^$domain=luluvid.com|vidara.to
+!
+/*.gif$domain=azrating.com|juicyvid.com
+/*.ico$domain=aznude.com
+/*svg$domain=mjedge.net
+/avatars*$domain=eporner.com
+/blog*$domain=eporner.com
+/countries*$domain=xfreehd.com
+/flags*$domain=3movs.com|eporner.com|txxx.me|yesvids.com
 !
 ###abmessage
 ###ad_popup
