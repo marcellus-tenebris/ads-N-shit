@@ -432,6 +432,7 @@
 ||gamcore.com^
 ||gamebol.com^
 ||gammae.com^
+||gapingbutt.com^
 ||gay-male-celebs.com^
 ||gay0day.com^
 ||gaya-sa.org^
@@ -498,6 +499,7 @@
 ||holed.com^
 ||holocaustremembrance.com^
 ||homelivesex.com^
+||homo.xxx^
 ||honeypot.com^
 ||hot-local-babes.com^
 ||hotjar.com^
@@ -792,6 +794,7 @@
 ||rjc.org^
 ||rjchq.org^
 ||rk.com^
+||rmzsglng.com^
 ||robbyporn.com^
 ||rollbar.com^
 ||rosetoyofficial-us.com^
@@ -1134,6 +1137,7 @@
 *$removeparam=ascsubtag
 *$removeparam=autoplay
 *$removeparam=campaign
+*$removeparam=campaignId
 *$removeparam=campaign_id
 *$removeparam=cid
 *$removeparam=click_id
@@ -1903,7 +1907,7 @@
 /*.gif$domain=azrating.com|juicyvid.com
 /*.ico$domain=aznude.com
 /*svg$domain=mjedge.net
-/avatars*$domain=eporner.com
+/avatars*$domain=allclassic.porn|eporner.com
 /blog*$domain=eporner.com
 /countries*$domain=xfreehd.com
 /flags*$domain=3movs.com|eporner.com|txxx.me|yesvids.com
