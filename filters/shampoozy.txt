@@ -576,6 +576,7 @@
 ||liner.com^
 ||links.services.disqus.com^
 ||litionsmeaseling.com^
+||live.nudevista.com^
 ||livehdcams.net^
 ||liveintent.com^
 ||liveramp.com^
@@ -587,6 +588,7 @@
 ||lotame.com^
 ||lovender.net^
 ||lovescape.com^
+||lpcrush.com^
 ||luckyorange.com^
 ||luckypick.top^
 ||luxyescort.com^
@@ -642,6 +644,7 @@
 ||mouseflow.de^
 ||mrpov.com^
 ||mrskin.com^
+||museher.com^
 ||my.com^
 ||my18teens.com^
 ||mybirds.org^
@@ -667,6 +670,7 @@
 ||newrelic.com^
 ||news.google.com^
 ||newsdaily.fun^
+||nextporn.com^
 ||nfbusty.com^
 ||nice.com^
 ||niceincontact.com^
@@ -747,6 +751,7 @@
 ||pornlynx.com^
 ||pornmate.com^
 ||pornnetworkdeals.com^
+||pornworks.com^
 ||pornworksai.com^
 ||pornx.co^
 ||posthog.com^
@@ -777,6 +782,7 @@
 ||quickearnmax.com^
 ||quillbot.com^
 ||qwerty24.net^
+||r34shorts.com^
 ||rabbitscams.sex^
 ||radware.com^
 ||raed.net^
@@ -892,6 +898,7 @@
 ||stayfocusd.com^
 ||stickyadstv.com^
 ||storygize.net^
+||stream.thepornapi.com^
 ||stuffserve.me^
 ||subwaysurfersapkworld.com^
 ||sultrai.com^
@@ -964,6 +971,7 @@
 ||trustarc.com^
 ||trwl1.com^
 ||tsthots.com^
+||tube.thepornapi.com^
 ||tubepartnership.com^
 ||tubeprofit.com^
 ||tubetraffic.com^
@@ -1009,6 +1017,7 @@
 ||viber.com^
 ||vidazoo.com^
 ||videopornoone.com^
+||vidsoda.com^
 ||viglink.com^
 ||vigrxdelayspray.com^
 ||vigrxplus.com^
@@ -1964,11 +1973,13 @@
 ##.cookie-banner
 ##.cookie-consent
 ##.cookie-notice
+##.cz-aside-ad-label
 ##.discord-widget-content
 ##.discount-popup
 ##.download-btn
 ##.download-overlay
 ##.download-vip-subscribe
+##.earn-nav
 ##.exit-intent
 ##.fade_in.text_link_holder
 ##.fake-play
