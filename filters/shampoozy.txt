@@ -1,7 +1,7 @@
 ! Title: 🧴 Shampoozy
 ! Homepage: https://github.com/marcellus-tenebris/ads-N-shit/tree/main 
 ! License: https://github.com/marcellus-tenebris/ads-N-shit/blob/main/LICENSE
-! Expires: 2 hour
+! Expires: 5 hour
 !
 ||1000fapvids.com^
 ||11oysters.com^
@@ -301,6 +301,7 @@
 ||comatozze.net^
 ||comscore.com^
 ||contacts.google.com^
+||content.drtuber.com^
 ||contextweb.com^
 ||copilot.cloud.microsoft^
 ||copilot.microsoft.com^
@@ -638,6 +639,7 @@
 ||morpheapp.net^
 ||mouseflow.com^
 ||mouseflow.de^
+||mrpov.com^
 ||mrskin.com^
 ||my.com^
 ||mybirds.org^
@@ -687,6 +689,7 @@
 ||okporn.xxx^
 ||olecams.com^
 ||omg10.com^
+||omnertb.com^
 ||omniture.com^
 ||omtrdc.net^
 ||openai.com/gptbot^
@@ -738,6 +741,7 @@
 ||porngames.tv^
 ||pornhubapparel.com^
 ||pornhubpremium.com^
+||pornlive.com^
 ||pornlynx.com^
 ||pornmate.com^
 ||pornnetworkdeals.com^
@@ -1014,6 +1018,7 @@
 ||vitals.vercel-insights.com^
 ||vivid.com^
 ||vividdreamsai.com^
+||vjs.zencdn.net^
 ||vkontakte.ru^
 ||vocaroo.com^
 ||voidlinux.eu^
@@ -1033,6 +1038,7 @@
 ||waystomeet.com^
 ||wd.adcolony.com^
 ||weather-analytics-events.apple.com^
+||webmaster.drtuber.com^
 ||webminepool.com^
 ||webview.unityads.unity3d.com^
 ||webz.io^
@@ -2053,6 +2059,8 @@ www.apkmirror.com##div.listWidget:nth-of-type(3)
 www.apkmirror.com##div.p-relative.listWidget:nth-of-type(6)
 www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
+www.deviantart.com##.DuRxKc
+www.deviantart.com##.vwOQMI.H05k4q.Q4hL4R.p1Al36
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
