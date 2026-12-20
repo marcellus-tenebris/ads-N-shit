@@ -1846,8 +1846,11 @@
 ||reddit.com^$removeparam=/^\x24original_url=/
 ||reddit.com^$removeparam=_branch_match_id
 ||reddit.com^$removeparam=correlation_id
+||reddit.com^$removeparam=ext-referrer
+||reddit.com^$removeparam=feed
 ||reddit.com^$removeparam=ref_campaign
 ||reddit.com^$removeparam=ref_source
+||reddit.com^$removeparam=screen_view_count
 ||reddit.com^$removeparam=share_id
 ||spotify.com^$removeparam=si
 ||tiktok.com^$removeparam=is_copy_url
@@ -2063,6 +2066,7 @@ www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
 www.deviantart.com##.DuRxKc
 www.deviantart.com##.vwOQMI.H05k4q.Q4hL4R.p1Al36
+www.instagram.com##.x1wjobn4.x1iyjqo2.xdt5ytf.x78zum5 > div
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
