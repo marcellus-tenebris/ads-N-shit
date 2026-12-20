@@ -289,6 +289,7 @@
 ||clientjs.io^
 ||clientjs.org^
 ||clothoff.app^
+||clubsweethearts.com^
 ||cmonbae.com^
 ||codegpt.co^
 ||cognyte.com^
@@ -642,6 +643,7 @@
 ||mrpov.com^
 ||mrskin.com^
 ||my.com^
+||my18teens.com^
 ||mybirds.org^
 ||mydreamcompanion.com^
 ||myeroblog.com^
