@@ -129,6 +129,7 @@
 ||amplifo.com^
 ||amplitude.com^
 ||an.facebook.com^
+||anacams.com^
 ||anal-angels.com^
 ||analytics-api.samsunghealthcn.com^
 ||analytics.google.com^
