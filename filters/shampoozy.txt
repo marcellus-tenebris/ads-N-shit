@@ -208,6 +208,7 @@
 ||blacked.com^
 ||blackrock.com^
 ||blackrockinvestmentinstitute.com^
+||blacksonblondes.com^
 ||blaze.today^
 ||blockchain-ads.com^
 ||bluekai.com^
@@ -340,6 +341,7 @@
 ||discountedporn.com^
 ||discover-tech.io^
 ||disqus.com^
+||dogfartnetwork.com^
 ||donaldjtrump.com^
 ||doppiocdn.com^
 ||doubleverify.com^
@@ -638,6 +640,7 @@
 ||mobvista.com^
 ||monatglobal.com^
 ||monetag.com^
+||mooselogi.com^
 ||morpheapk.com^
 ||morpheapp.net^
 ||mouseflow.com^
@@ -717,6 +720,7 @@
 ||pcupdater.pro^
 ||perplexitybot.com^
 ||pervarchive.com^
+||pervertiumlive.com^
 ||phallomax.com^
 ||pineapplesupport.org^
 ||ping.chartbeat.net^
@@ -1904,16 +1908,11 @@
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
 ||cdn.search.brave.com/serp/v3/_app/immutable/assets/waves-bg-bottom-dark.n8eIvPwY.svg$image
 ||cdn77.pornoxo.com/pxo/www/img/fpbg/bg2.webp$image
-||f-droid.org/assets/download-fdroid-qr_rt62kUMmGMIMhgDgUUWjYefCQjazGqLRlAZ7WOgSSlg=.png$image
-||f-droid.org/assets/liberapay_donate_button_GHdOOfmFJNeSXjfjnA-98XtIuEfvE6cNJjHgHOhjdv0=.svg$image
-||f-droid.org/assets/opencollective_button_iIGF0Hixdj0EaYR3Sd7FRigTVcl7QPGu6kaoBmXHjZI=.png$image
-||f-droid.org/assets/phone-frame_kEDoOnDDPLnsqH4lVaEun9wfQgM9ivrhk5OiUWWdKHc=.png$image
 ||fapello.com/assets/images/welcomebar*.png$image
 ||gstatic.com/youtube/img/promos/$image
 ||i.bgicdn.com/live/*$image
 ||temp-mail.org/*$image
 ||www.megatube.xxx/*.js$image
-||www.milftvx.com/lo/$image
 ||www.pictoa.com/img/messenger*$image
 ||xmissy.nl/*/adfiles/*$image
 !
@@ -1925,13 +1924,14 @@
 ||google.com^$domain=chatgpt.com|reddit.com|videa.hu
 ||googleapis.com^$domain=luluvid.com|vidara.to
 !
-/*.gif$domain=azrating.com|fpo.xxx|juicyvid.com|thenipslip.com
+/*.gif$domain=azrating.com|fpo.xxx|juicyvid.com|sextvx.com|thenipslip.com
 /*.ico$domain=aznude.com
-/*.svg$domain=mjedge.net
+/*.svg$domain=fapnado.com|mjedge.net
 /avatars$domain=allclassic.porn|eporner.com
 /blog$domain=eporner.com
 /countries$domain=xfreehd.com
 /flags$domain=3movs.com|eporner.com|txxx.me|xvideos.com|yesvids.com
+/lo$domain=milftvx.com|sextvx.com
 !
 ###abmessage
 ###ad_popup
@@ -2044,6 +2044,7 @@
 ##div#status-bubble
 ##div.dh-ad-box
 !
+pornfreenow.com##+js(set-cookie, kt_agecheck, 1)
 www.youtube.com##+js(nano-stb, resolve(1), *, 0.001)
 www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.ab_pl_man, false)
 www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_enable_ab_rsp_cl, false)
@@ -2076,6 +2077,7 @@ www.apkmirror.com##div.p-relative.listWidget:nth-of-type(6)
 www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
 www.deviantart.com##.DuRxKc
+www.deviantart.com##.WBKYLB.MUL49O.odC8_l
 www.deviantart.com##.vwOQMI.H05k4q.Q4hL4R.p1Al36
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
