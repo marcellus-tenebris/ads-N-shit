@@ -1,7 +1,7 @@
 ! Title: 🧴 Shampoozy
 ! Homepage: https://github.com/marcellus-tenebris/ads-N-shit/tree/main 
 ! License: https://github.com/marcellus-tenebris/ads-N-shit/blob/main/LICENSE
-! Expires: 5 hour
+! Expires: 2 hour
 !
 ||1000fapvids.com^
 ||11oysters.com^
@@ -120,6 +120,7 @@
 ||alicdn.com^
 ||alimama.com^
 ||allot.com^
+||alohabrowser.com^
 ||alphabet.com^
 ||altayebaat.app^
 ||altayebaat.com^
@@ -416,6 +417,7 @@
 ||flock.com^
 ||flocksafety.com^
 ||flurry.com^
+||fontheader.com^
 ||fonts.googleapis.com^
 ||forbusiness.snapchat.com^
 ||forter.com^
@@ -1922,17 +1924,20 @@
 @@||googleusercontent.com^$domain=drive.google.com|youtube.com
 @@||gravatar.com^$domain=letterboxd.com
 !
-||google.com^$domain=chatgpt.com|reddit.com|videa.hu
+||google.com^$domain=celebritymovieblog.com|chatgpt.com|reddit.com|videa.hu
 ||googleapis.com^$domain=luluvid.com|vidara.to
 !
 /*.gif$domain=azrating.com|fpo.xxx|juicyvid.com|sextvx.com|thenipslip.com
 /*.ico$domain=aznude.com
-/*.svg$domain=fapnado.com|mjedge.net
+/*.svg$domain=celebmasta.com|fapnado.com|mjedge.net
+!
 /avatars$domain=allclassic.porn|eporner.com
 /blog$domain=eporner.com
 /countries$domain=xfreehd.com
 /flags$domain=3movs.com|eporner.com|txxx.me|xvideos.com|yesvids.com
+/img$domain=celebritymovieblog.com
 /lo$domain=milftvx.com|sextvx.com
+/logo$domain=vidara.to
 !
 ###abmessage
 ###ad_popup
@@ -1946,6 +1951,7 @@
 ###js-chat-bubble
 ###modal-premium
 ##.CookieConsent_banner__V5vCp
+##.Social
 ##.ad
 ##.ad-bottom-holder.ad-zone
 ##.ad-container
@@ -1968,6 +1974,7 @@
 ##.aside-avd-wrap
 ##.avd-heading.heading
 ##.browser-update-notice
+##.btn.live-cams
 ##.close-play__container
 ##.comments__warning
 ##.consent-banner
@@ -1981,11 +1988,13 @@
 ##.download-btn
 ##.download-overlay
 ##.download-vip-subscribe
+##.earn-btn
 ##.earn-nav
 ##.exit-intent
 ##.fade_in.text_link_holder
 ##.fake-play
 ##.feedback-widget
+##.fh-ad
 ##.fixed-header
 ##.floating-banner
 ##.floating-button
@@ -2008,6 +2017,8 @@
 ##.left-nav-sponsor
 ##.location-request
 ##.mobile-app-banner
+##.mobile-slogan-ai-gf.btn
+##.mobile-slogan-dating.btn
 ##.more-porn-links-menu
 ##.mt-ad-footer_global.mt-ad-slot
 ##.native-ad-grid
@@ -2024,6 +2035,7 @@
 ##.promo
 ##.promotion
 ##.push-notification-prompt
+##.share-post
 ##.shown.player-top-line
 ##.sp-bottom
 ##.sponsor__info
