@@ -1864,6 +1864,7 @@
 ||spotify.com^$removeparam=si
 ||tiktok.com^$removeparam=is_copy_url
 ||tiktok.com^$removeparam=is_from_webapp
+||tiktok.com^$removeparam=lang
 ||tiktok.com^$removeparam=sender_device
 ||tiktok.com^$removeparam=sender_web_id
 ||twitter.com^$removeparam=/^(ref_?)?src=/
@@ -1897,8 +1898,8 @@
 ||www.fapnado.com/ads/*$media
 ||x-x-x.tube/*/spicy-box.*$media
 !
-||*/RTA*.*$image
-||*/rta*.*$image
+||*/*RTA*.*$image
+||*/*rta*.*$image
 !
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
 ||cdn.search.brave.com/serp/v3/_app/immutable/assets/waves-bg-bottom-dark.n8eIvPwY.svg$image
@@ -1924,13 +1925,13 @@
 ||google.com^$domain=chatgpt.com|reddit.com|videa.hu
 ||googleapis.com^$domain=luluvid.com|vidara.to
 !
-/*.gif$domain=azrating.com|juicyvid.com
+/*.gif$domain=azrating.com|fpo.xxx|juicyvid.com|thenipslip.com
 /*.ico$domain=aznude.com
-/*svg$domain=mjedge.net
-/avatars*$domain=allclassic.porn|eporner.com
-/blog*$domain=eporner.com
-/countries*$domain=xfreehd.com
-/flags*$domain=3movs.com|eporner.com|txxx.me|yesvids.com
+/*.svg$domain=mjedge.net
+/avatars$domain=allclassic.porn|eporner.com
+/blog$domain=eporner.com
+/countries$domain=xfreehd.com
+/flags$domain=3movs.com|eporner.com|txxx.me|xvideos.com|yesvids.com
 !
 ###abmessage
 ###ad_popup
@@ -2089,6 +2090,7 @@ www.youtube.com###country-code
 www.youtube.com###sponsor-button
 www.youtube.com###subscribe-button > .ytd-watch-metadata.style-scope
 www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
+www.youtube.com##.ytp-overlay-bottom-right
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(2)
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(3)
 www.youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:nth-of-type(3)
