@@ -2052,7 +2052,6 @@ serializd.com,www.apkmirror.com##.footer
 store.kde.org,www.gnome-look.org##.container-wide.footer
 !
 f-droid.org##.site-footer
-instagram.com##*:style(animation: none !important; transition: none !important;)
 letterboxd.com##*:not(.avatar *):not(.avatar):not(.attribution *):not(.attribution):style(border-radius: 0 !important)
 letterboxd.com##.film-news.section-margin
 letterboxd.com##.js-hide-in-app.js-page-footer.page-footer
@@ -2078,7 +2077,6 @@ www.apkmirror.com##div.p-relative.listWidget:nth-of-type(7)
 www.aznude.com##.native-footer-mobile
 www.deviantart.com##.DuRxKc
 www.deviantart.com##.vwOQMI.H05k4q.Q4hL4R.p1Al36
-www.instagram.com##.x1wjobn4.x1iyjqo2.xdt5ytf.x78zum5 > div
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
