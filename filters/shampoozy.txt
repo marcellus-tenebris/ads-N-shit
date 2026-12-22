@@ -850,6 +850,7 @@
 ||servicer.adskeeper.co.uk^
 ||serving-sys.com^
 ||sex.tok^
+||sexad.net^
 ||sexcamgold.com^
 ||sexflirtbox.com^
 ||sexlikereal.com^
@@ -1582,7 +1583,6 @@
 ||sensorsdata.cn^$third-party
 ||sentry.io^$third-party
 ||sessionstack.com^$third-party
-||sexad.net^$third-party
 ||sextable.com^$third-party
 ||sextracker.com^$third-party
 ||shareasale.com^$third-party
