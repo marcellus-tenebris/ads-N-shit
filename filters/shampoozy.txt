@@ -601,7 +601,6 @@
 ||luxyescort.com^
 ||made.porn^
 ||magmaclick.com^
-||magsrv.com^
 ||mail-ads.google.com^
 ||mail.ru^
 ||mailchimp.com/track^
@@ -1938,13 +1937,14 @@
 /*.ico$domain=aznude.com
 /*.svg$domain=celebmasta.com|fapnado.com|mjedge.net
 !
-/avatars$domain=allclassic.porn|eporner.com
+/avatars$domain=3movs.com|allclassic.porn|eporner.com
 /blog$domain=eporner.com
 /countries$domain=xfreehd.com
 /flags$domain=3movs.com|eporner.com|txxx.me|xvideos.com|yesvids.com
 /img$domain=celebritymovieblog.com
 /lo$domain=milftvx.com|sextvx.com
 /logo$domain=vidara.to
+/telegram$domain=celebritymovieblog.com
 !
 ###abmessage
 ###ad_popup
