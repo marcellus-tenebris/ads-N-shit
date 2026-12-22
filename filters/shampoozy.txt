@@ -177,6 +177,7 @@
 ||azmen.com^
 ||aznude.pics^
 ||aznudelive.com^
+||azrating.com^
 ||aztube.com^
 ||backroomcastingcouch.com^
 ||badiltech.com^
@@ -197,6 +198,7 @@
 ||belacash.net^
 ||benaughty.com^
 ||best4kpornsites.com^
+||bestfreesexgames.com^
 ||bestpillservice.com^
 ||bestpornsites.org^
 ||bicupid.com^
@@ -247,7 +249,6 @@
 ||camsexfree.net^
 ||camsoda.ai^
 ||camsoda.com^
-||camsoda.webcam^
 ||camsparty.com^
 ||candiru.com^
 ||candyai.com^
@@ -349,6 +350,7 @@
 ||doubleverify.com^
 ||downloadkeeper.com^
 ||downloadrr.com^
+||downloadwecima.blogspot.com^
 ||dpnode.online^
 ||dragonbyte-tech.com^
 ||dreamydolls.com^
@@ -667,6 +669,7 @@
 ||nativo.com^
 ||nelvoroq.com^
 ||neo4j.com^
+||netdna.bootstrapcdn.com^
 ||netlify.app^
 ||netnesspb.com^
 ||netnut.io^
@@ -714,6 +717,7 @@
 ||ourdream.ai^
 ||ourdream.biz^
 ||outbrain.com^
+||ozonofriends.online^
 ||paddle.com^
 ||padresprotegen.com^
 ||pagead2.googleadservices.com^
@@ -1057,10 +1061,12 @@
 ||wd.adcolony.com^
 ||weather-analytics-events.apple.com^
 ||webmaster.drtuber.com^
+||webmaster.iceporn.com^
 ||webminepool.com^
 ||webview.unityads.unity3d.com^
 ||webz.io^
 ||wechatbot.te.eg^
+||wecimma.com^
 ||weights.gg^
 ||wetab.co^
 ||wetab.com^
@@ -1134,6 +1140,7 @@
 ||.il^
 ||.in^
 ||.shop^
+||.webcam^
 !
 *$permissions=battery=()
 *$permissions=geolocation=()
@@ -1927,7 +1934,7 @@
 ||google.com^$domain=celebritymovieblog.com|chatgpt.com|reddit.com|videa.hu
 ||googleapis.com^$domain=luluvid.com|vidara.to
 !
-/*.gif$domain=azrating.com|fpo.xxx|juicyvid.com|sextvx.com|thenipslip.com
+/*.gif$domain=aznude.com|fpo.xxx|juicyvid.com|sextvx.com|thenipslip.com
 /*.ico$domain=aznude.com
 /*.svg$domain=celebmasta.com|fapnado.com|mjedge.net
 !
