@@ -2079,6 +2079,8 @@ letterboxd.com##.js-hide-in-app.js-page-footer.page-footer
 mcpelife.com##.app-panel-wrap
 ok.ru###hook_Block_AuthLoginAutoOpen
 reddit.com##*:style(border-radius: 0 !important)
+reddit.com##.fp-avatar-container, .fp-avatar-container *:style(border-radius: 50% !important; clip-path: circle(50%) !important;)
+reddit.com##img[src*="communityIcon"], img[src*="profileIcon"], img[src*="snoovatar"], img[src*="redditstatic.com/avatars"], img[class*="subreddit-icon"], [class*="subreddit-icon"] img:style(border-radius: 50% !important; clip-path: circle(50%) !important;)
 search.brave.com###main > .svelte-jz8lnl
 search.brave.com##*:style(border-radius: 0 !important)
 serializd.com##.r-13qz1uu.r-3pj75a.r-w7s2jr.r-11c0sde.r-1peese0.r-15pk7w6.r-1dzdj1l.r-bnwqim.r-1udh08x.css-g5y9jx
