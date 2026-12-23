@@ -491,6 +491,7 @@
 ||goodle.com^
 ||googleads.g.doubleclick.net^
 ||googleusercontent.com^
+||gotovideoreel.xyz^
 ||graph.facebook.com^
 ||gravatar.com^
 ||growcdnssedge.com^
@@ -1207,6 +1208,7 @@
 *$removeparam=mc_eid
 *$removeparam=msclkid
 *$removeparam=muted
+*$removeparam=mweb_loid
 *$removeparam=ocid
 *$removeparam=pcrid
 *$removeparam=pid
