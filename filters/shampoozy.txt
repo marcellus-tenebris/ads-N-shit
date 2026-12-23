@@ -9,6 +9,7 @@
 ||1xlite-65453.pro^
 ||4dsply.com^
 ||4kwallpapers.top^
+||4short.xyz^
 ||6sense.com^
 ||7lha.com^
 ||ab-tasty.com^
@@ -170,6 +171,7 @@
 ||auction.unityads.unity3d.com^
 ||authoritymedia.com^
 ||avantlink.com^
+||avideos.xyz^
 ||avrevenue.com^
 ||awempire.com^
 ||awin1.com^
@@ -215,6 +217,7 @@
 ||blacksonblondes.com^
 ||blaze.today^
 ||blockchain-ads.com^
+||blogspot.com^
 ||bluekai.com^
 ||bmedia.justservingfiles.net^
 ||bnc.lt^
@@ -255,6 +258,7 @@
 ||candyai.love^
 ||canva.com/api/analytics^
 ||casalemedia.com^
+||cc.cd^
 ||ccbot.org^
 ||cdn.amplifo.com^
 ||cdn.amplifo^
@@ -263,6 +267,7 @@
 ||cdn.storagexhd.com
 ||cdn.twinrdengine.com^
 ||cdn77.com/analytics^
+||cedarclip.com
 ||celebjihad.live^
 ||celebmakerai.com^
 ||celebricunt.com^
@@ -693,6 +698,7 @@
 ||nsa.gov^
 ||nsfwlists.com^
 ||nsogroup.com^
+||nsxra.online^
 ||nudata.com^
 ||nudatasecurity.com^
 ||nudex.top^
@@ -1010,6 +1016,7 @@
 ||unity3d.com^
 ||unpkg.com^
 ||updatestar.com^
+||urlify.stream^
 ||us.i.posthog.com^
 ||use.fontawesome.com^
 ||userapi.com^
@@ -1139,7 +1146,9 @@
 ||.icu^
 ||.il^
 ||.in^
+||.party^
 ||.shop^
+||.site^
 ||.webcam^
 !
 *$permissions=battery=()
