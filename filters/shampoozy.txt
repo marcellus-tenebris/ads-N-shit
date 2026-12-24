@@ -864,6 +864,7 @@
 ||s.pemsrv.com^
 ||s.zline0.com^
 ||samsami.online^
+||santatracker.google.com^
 ||savedvids.com^
 ||savina_oficial.com^
 ||sber.ru^
