@@ -14,6 +14,7 @@
 ||4short.xyz^
 ||6sense.com^
 ||7lha.com^
+||a.deviantart.net^
 ||ab-tasty.com^
 ||abcam.co^
 ||abcam.com^
@@ -475,6 +476,7 @@
 ||genesisporn.net^
 ||get.adobe.com^
 ||getadblock.com^
+||getfucka.com^
 ||getriffri.com^
 ||ggptnetwork.com^
 ||ggtrk.co^
@@ -1094,6 +1096,7 @@
 ||weather-analytics-events.apple.com^
 ||webmaster.drtuber.com^
 ||webmaster.iceporn.com^
+||webmasters.porngem.com^
 ||webminepool.com^
 ||webview.unityads.unity3d.com^
 ||webz.io^
@@ -1208,7 +1211,9 @@
 *$removeparam=cid
 *$removeparam=click_id
 *$removeparam=clickid
+*$removeparam=cref
 *$removeparam=cvid
+*$removeparam=external_ref
 *$removeparam=extra_1
 *$removeparam=fbclid
 *$removeparam=fe
@@ -1217,6 +1222,7 @@
 *$removeparam=gbraid
 *$removeparam=gclid
 *$removeparam=irclickid
+*$removeparam=jplx
 *$removeparam=mall_affr
 *$removeparam=mc_cid
 *$removeparam=mc_eid
@@ -1243,6 +1249,7 @@
 *$removeparam=shared
 *$removeparam=site_id
 *$removeparam=srsltid
+*$removeparam=start_radio
 *$removeparam=stream_id
 *$removeparam=subid1
 *$removeparam=subid2
