@@ -215,6 +215,7 @@
 ||blacksonblondes.com^
 ||blaze.today^
 ||blockchain-ads.com^
+||blog.analdin.com^
 ||blogspot.com^
 ||bluekai.com^
 ||bmedia.justservingfiles.net^
@@ -264,7 +265,6 @@
 ||cdn.twinrdengine.com^
 ||cdn77.com/analytics^
 ||cedarclip.com
-||celebjihad.live^
 ||celebmakerai.com^
 ||celebricunt.com^
 ||celebrityzoom.com^
@@ -336,9 +336,11 @@
 ||delight-vr.com^
 ||deliver.ptgncdn.com^
 ||demandbase.com^
+||demdex.net^
 ||deviantartads.com^
 ||dfrs31kg.com^
 ||dickhddaily.com^
+||didomi.io^
 ||diffusedpassionquaking.com^
 ||discord.com/api/science^
 ||discountedporn.com^
@@ -348,6 +350,7 @@
 ||donaldjtrump.com^
 ||doppiocdn.com^
 ||doubleverify.com^
+||douyin.com^
 ||downloadkeeper.com^
 ||downloadrr.com^
 ||downloadwecima.blogspot.com^
@@ -355,25 +358,34 @@
 ||dragonbyte-tech.com^
 ||dreamydolls.com^
 ||dreamyshorts.com^
-||dscgirls.live^
+||drift.com^
+||driftt.com^
 ||dudeai.click^
 ||dune.com/api/analytics^
+||dwin1.com^
 ||e.deviantart.net^
 ||earthcleaner.cc^
 ||egydead.app^
 ||egydead.yachts^
 ||elbitamerica.com^
 ||elbitsystems.com^
+||elliptic.co^
 ||elomlat.net^
+||eloqua.com^
+||emxdgt.com^
 ||engine.trialhd.com^
 ||engine.trialhd^
+||ensighten.com^
 ||epornercams.com^
 ||erikalust.com^
+||ero-advertising.com^
+||eroAdvertising.com^
 ||erofights.com^
 ||erosgen.com^
 ||eroticbeauty.com^
 ||ersties.com^
 ||escortsites.org^
+||eulerian.net^
 ||eunow4u.com^
 ||everesttech.net^
 ||exacttarget.com^
@@ -394,7 +406,6 @@
 ||faphouse1.com^
 ||faphouse4k.com^
 ||fapify.com^
-||fapnow.live^
 ||fasel-hd.com^
 ||fasr.com^
 ||fauxporn.com^
@@ -542,7 +553,6 @@
 ||ixigua.com^
 ||jacquieetmicheltv.net^
 ||jasonsavard.com^
-||javhdporn.live^
 ||javmit.com^
 ||jerkmate.com^
 ||jerkmates.com^
@@ -617,7 +627,6 @@
 ||maxai.app^
 ||maxai.co^
 ||maxai.com^
-||maxai.live^
 ||maxai.net^
 ||maxai.org^
 ||maxcdn.bootstrapcdn.com^
@@ -756,6 +765,7 @@
 ||pixel.wp.com^
 ||play.google.com^
 ||playbox.com^
+||playboy.com^
 ||playbun.com^
 ||players.brightcove.net/analytics^
 ||playhubconnect.com^
@@ -885,7 +895,6 @@
 ||shemalez.com^
 ||shesfreakylive.com^
 ||sider.com^
-||sider.live^
 ||sider.net^
 ||similarweb.com^
 ||sinclub.nl^
@@ -1022,7 +1031,6 @@
 ||undress.cc^
 ||undress.co^
 ||undress.com^
-||undress.live^
 ||undress.org^
 ||undressai.tools^
 ||undressherapp.org^
@@ -1092,7 +1100,6 @@
 ||wetab.co^
 ||wetab.com^
 ||wetab.link^
-||wetab.live^
 ||wetab.net^
 ||wetab.org^
 ||whatfix.com^
@@ -1160,6 +1167,7 @@
 ||.icu^
 ||.il^
 ||.in^
+||.live^
 ||.party^
 ||.shop^
 ||.site^
@@ -1187,6 +1195,7 @@
 *$removeparam=adj_creative
 *$removeparam=adj_t
 *$removeparam=aff_id
+*$removeparam=aff_request_id
 *$removeparam=affiliate_id
 *$removeparam=ascsubtag
 *$removeparam=autoplay
@@ -1197,6 +1206,7 @@
 *$removeparam=click_id
 *$removeparam=clickid
 *$removeparam=cvid
+*$removeparam=extra_1
 *$removeparam=fbclid
 *$removeparam=fe
 *$removeparam=fl
@@ -1204,11 +1214,14 @@
 *$removeparam=gbraid
 *$removeparam=gclid
 *$removeparam=irclickid
+*$removeparam=mall_affr
 *$removeparam=mc_cid
 *$removeparam=mc_eid
 *$removeparam=msclkid
 *$removeparam=muted
 *$removeparam=mweb_loid
+*$removeparam=nav_entry_point
+*$removeparam=nav_source
 *$removeparam=ocid
 *$removeparam=pcrid
 *$removeparam=pid
@@ -1223,6 +1236,7 @@
 *$removeparam=rid
 *$removeparam=rp
 *$removeparam=share
+*$removeparam=share_id
 *$removeparam=shared
 *$removeparam=site_id
 *$removeparam=srsltid
@@ -1459,19 +1473,6 @@
 ||crwdcntrl.net^$third-party
 ||datadome.co^$third-party
 ||db-ip.com^$third-party
-||demdex.net^$third-party
-||didomi.io^$third-party
-||douyin.com^$third-party
-||drift.com^$third-party
-||driftt.com^$third-party
-||dwin1.com^$third-party
-||elliptic.co^$third-party
-||eloqua.com^$third-party
-||emxdgt.com^$third-party
-||ensighten.com^$third-party
-||ero-advertising.com^$third-party
-||eroAdvertising.com^$third-party
-||eulerian.net^$third-party
 ||everflow.io^$third-party
 ||experian.com^$third-party
 ||extmaps-api.yandex.net^$third-party
@@ -1785,14 +1786,12 @@
 !
 ||aliexpress.*^$removeparam=/^scm[_a-z-]*=/
 ||aliexpress.*^$removeparam=af
-||aliexpress.*^$removeparam=aff_request_id
 ||aliexpress.*^$removeparam=algo_expid
 ||aliexpress.*^$removeparam=algo_pvid
 ||aliexpress.*^$removeparam=btsid
 ||aliexpress.*^$removeparam=cv
 ||aliexpress.*^$removeparam=dp
 ||aliexpress.*^$removeparam=gps-id
-||aliexpress.*^$removeparam=mall_affr
 ||aliexpress.*^$removeparam=sk
 ||aliexpress.*^$removeparam=terminal_id
 ||aliexpress.*^$removeparam=ws_ab_test
@@ -1808,10 +1807,6 @@
 ||amazon.*^$removeparam=pf_rd_s
 ||amazon.*^$removeparam=pf_rd_t
 ||amazon.*^$removeparam=ref
-||ebay.*^$removeparam=_from
-||ebay.*^$removeparam=_trkparms
-||ebay.*^$removeparam=_trksid
-||ebay.*^$removeparam=hash
 ||yandex.*^$removeparam=lr
 ||yandex.*^$removeparam=redircnt
 !
@@ -1821,6 +1816,7 @@
 ||facebook.com^$removeparam=_nc_x
 ||facebook.com^$removeparam=_rdr
 ||facebook.com^$removeparam=action_history
+||facebook.com^$removeparam=category
 ||facebook.com^$removeparam=comment_tracking
 ||facebook.com^$removeparam=dti
 ||facebook.com^$removeparam=eav
@@ -1839,6 +1835,7 @@
 ||facebook.com^$removeparam=referral_story_type
 ||facebook.com^$removeparam=referral_ui_component
 ||facebook.com^$removeparam=sfnsn
+||facebook.com^$removeparam=source
 ||facebook.com^$removeparam=tracking
 ||facebook.com^$removeparam=video_source
 ||facebook.com^$removeparam=wtsid
@@ -1871,7 +1868,6 @@
 ||reddit.com^$removeparam=ref_campaign
 ||reddit.com^$removeparam=ref_source
 ||reddit.com^$removeparam=screen_view_count
-||reddit.com^$removeparam=share_id
 ||spotify.com^$removeparam=si
 ||tiktok.com^$removeparam=is_copy_url
 ||tiktok.com^$removeparam=is_from_webapp
@@ -1889,9 +1885,7 @@
 ||x.com^$removeparam=s
 ||x.com^$removeparam=t
 ||xhamster.com^$removeparam=referrer
-||xhamster.com^$removeparam=utm_source
 ||xvideos.com^$removeparam=referrer
-||xvideos.com^$removeparam=utm_source
 ||youtube.com^$removeparam=app
 ||youtube.com^$removeparam=cbrd
 ||youtube.com^$removeparam=feature
@@ -1911,6 +1905,7 @@
 !
 ||*/*RTA*.*$image
 ||*/*rta*.*$image
+||*/captcha/comments/$image
 !
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
 ||cdn.search.brave.com/serp/v3/_app/immutable/assets/waves-bg-bottom-dark.n8eIvPwY.svg$image
@@ -2081,6 +2076,7 @@ ok.ru###hook_Block_AuthLoginAutoOpen
 reddit.com##*:style(border-radius: 0 !important)
 reddit.com##.fp-avatar-container, .fp-avatar-container *:style(border-radius: 50% !important; clip-path: circle(50%) !important;)
 reddit.com##img[src*="communityIcon"], img[src*="profileIcon"], img[src*="snoovatar"], img[src*="redditstatic.com/avatars"], img[class*="subreddit-icon"], [class*="subreddit-icon"] img:style(border-radius: 50% !important; clip-path: circle(50%) !important;)
+reddit.com##li .w-xl.h-xl.shrink-0, li .w-xl.h-xl.shrink-0 *:style(border-radius: 50% !important; clip-path: circle(50%) !important;)
 search.brave.com###main > .svelte-jz8lnl
 search.brave.com##*:style(border-radius: 0 !important)
 serializd.com##.r-13qz1uu.r-3pj75a.r-w7s2jr.r-11c0sde.r-1peese0.r-15pk7w6.r-1dzdj1l.r-bnwqim.r-1udh08x.css-g5y9jx
@@ -2101,11 +2097,13 @@ www.aznude.com##.native-footer-mobile
 www.deviantart.com##.DuRxKc
 www.deviantart.com##.WBKYLB.MUL49O.odC8_l
 www.deviantart.com##.vwOQMI.H05k4q.Q4hL4R.p1Al36
+www.facebook.com##.x1v0nzow.x1ceravr.xgmub6v.x193iq5w
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
 www.reddit.com##.h-0.z-1.top-\[var\(--shreddit-header-height\)\].sticky
 www.reddit.com##.xs\:rounded-4.hover\:bg-neutral-background-hover.cursor-pointer.py-md.px-md.my-2xs.gap-md.items-center.isolate.relative.xs\:flex.grid
+www.reddit.com##shreddit-post > span:nth-child(1)
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
