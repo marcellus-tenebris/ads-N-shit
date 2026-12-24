@@ -6,6 +6,8 @@
 ||1000fapvids.com^
 ||11oysters.com^
 ||1passforallsites.com^
+||1win.fyi^
+||1win.io^
 ||1xlite-65453.pro^
 ||4dsply.com^
 ||4kwallpapers.top^
@@ -406,6 +408,7 @@
 ||faphouse1.com^
 ||faphouse4k.com^
 ||fapify.com^
+||fapnado.com^
 ||fasel-hd.com^
 ||fasr.com^
 ||fauxporn.com^
@@ -1900,7 +1903,6 @@
 !
 ||stream.thepornapi.com/native/*$media
 ||vxf3db5.cachefly.net/*.mp4$media
-||www.fapnado.com/ads/*$media
 ||x-x-x.tube/*/spicy-box.*$media
 !
 ||*/*RTA*.*$image
@@ -2015,6 +2017,7 @@
 ##.header_premium_bar
 ##.header_roulette_button
 ##.hqb-topbar
+##.in-player-ad
 ##.install-app-banner
 ##.left-nav-sponsor
 ##.location-request
