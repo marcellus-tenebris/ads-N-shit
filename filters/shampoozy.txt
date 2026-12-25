@@ -507,6 +507,7 @@
 ||goodle.com^
 ||googleads.g.doubleclick.net^
 ||googleusercontent.com^
+||goolag.com^
 ||gotovideoreel.xyz^
 ||graph.facebook.com^
 ||gravatar.com^
@@ -1214,10 +1215,12 @@
 *$removeparam=clickid
 *$removeparam=cref
 *$removeparam=cvid
+*$removeparam=entry_point
 *$removeparam=external_ref
 *$removeparam=extra_1
 *$removeparam=fbclid
 *$removeparam=fe
+*$removeparam=filter
 *$removeparam=fl
 *$removeparam=fr
 *$removeparam=gbraid
@@ -1235,6 +1238,9 @@
 *$removeparam=ocid
 *$removeparam=pcrid
 *$removeparam=pid
+*$removeparam=placement
+*$removeparam=play
+*$removeparam=pp
 *$removeparam=promo
 *$removeparam=psid
 *$removeparam=pstd
@@ -1249,6 +1255,7 @@
 *$removeparam=share_id
 *$removeparam=shared
 *$removeparam=site_id
+*$removeparam=sk
 *$removeparam=srsltid
 *$removeparam=start_radio
 *$removeparam=stream_id
