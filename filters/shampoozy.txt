@@ -159,6 +159,7 @@
 ||appsflyer.com.akadns.net^
 ||appsflyer.com^
 ||appsflyer.dev^
+||apptjmp.com^
 ||arabclicks.com^
 ||arabicads.com^
 ||arkoselabs.com^
@@ -512,6 +513,7 @@
 ||graph.facebook.com^
 ||gravatar.com^
 ||growcdnssedge.com^
+||guger.cx^
 ||guidepaparazzisurface.com^
 ||gukahdbam.com^
 ||gunsofglorygame.com^
@@ -706,6 +708,7 @@
 ||niri.org^
 ||nitrocdn.com^
 ||nitropack.io^
+||nordvpn.net^
 ||northropgrumman.com^
 ||notegpt.io^
 ||nowifigames.org^
@@ -1861,10 +1864,6 @@
 ||google.com^$removeparam=gs_ssp
 ||google.com^$removeparam=uact
 ||google.com^$removeparam=ved
-||imdb.com^$removeparam=/^pf_rd_[a-z]*=/
-||indeed.com^$removeparam=/^[a-z]*tk=/
-||indeed.com^$removeparam=alid
-||indeed.com^$removeparam=from
 ||instagram.com^$removeparam=igsh
 ||instagram.com^$removeparam=igshid
 ||linkedin.com/learning$removeparam=u
@@ -1886,7 +1885,7 @@
 ||reddit.com^$removeparam=ref_campaign
 ||reddit.com^$removeparam=ref_source
 ||reddit.com^$removeparam=screen_view_count
-||spotify.com^$removeparam=si
+||reddit.com^$removeparam=tl
 ||tiktok.com^$removeparam=is_copy_url
 ||tiktok.com^$removeparam=is_from_webapp
 ||tiktok.com^$removeparam=lang
@@ -1896,7 +1895,6 @@
 ||twitter.com^$removeparam=cn
 ||twitter.com^$removeparam=ref_url
 ||twitter.com^$removeparam=t
-||wired.com^$removeparam=intcid
 ||x.com^$removeparam=/^(ref_?)?src=/
 ||x.com^$removeparam=cn
 ||x.com^$removeparam=ref_url
@@ -1940,7 +1938,7 @@
 @@||.ai^$domain=claude.ai
 @@||cdn.jsdelivr.net^$domain=fawesome.tv
 @@||googleusercontent.com^$domain=drive.google.com|youtube.com
-@@||gravatar.com^$domain=letterboxd.com
+@@||secure.gravatar.com^$domain=letterboxd.com
 !
 ||google.com^$domain=celebritymovieblog.com|chatgpt.com|reddit.com|videa.hu
 ||googleapis.com^$domain=luluvid.com|vidara.to
