@@ -730,6 +730,7 @@
 ||omnertb.com^
 ||omniture.com^
 ||omtrdc.net^
+||onelink.me^
 ||onesignal.com^
 ||onetrust.com^
 ||openai.com/gptbot^
@@ -830,6 +831,7 @@
 ||qufolima.com^
 ||quickchart.io^
 ||quickearnmax.com^
+||quicklook4u.com^
 ||quillbot.com^
 ||qwerty24.net^
 ||r34shorts.com^
@@ -1156,6 +1158,7 @@
 ||yourpcupdater.com^
 ||yt.psee.ly^
 ||yt.psee^
+||zabrty.com^
 ||zazufi.com^
 ||zdassets.com^
 ||zemanta.com^
@@ -1911,6 +1914,7 @@
 ||youtube.com^$removeparam=pp
 ||youtube.com^$removeparam=rco
 ||youtube.com^$removeparam=si
+||youtube.com^$removeparam=sp
 ||youtube.com^$removeparam=ucbcb
 !
 ||juicyvid.com/ads/*$subdocument
@@ -2127,6 +2131,7 @@ www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
 www.youtube.com###sponsor-button
 www.youtube.com###subscribe-button > .ytd-watch-metadata.style-scope
+www.youtube.com##.ytLockupAttachmentsViewModelHost
 www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
 www.youtube.com##.ytp-overlay-bottom-right
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(2)
