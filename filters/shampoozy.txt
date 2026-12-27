@@ -718,6 +718,7 @@
 ||nsxra.online^
 ||nudata.com^
 ||nudatasecurity.com^
+||nudely.fit^
 ||nudex.top^
 ||nudify.now^
 ||nurumassage.com^
@@ -988,6 +989,7 @@
 ||thickcash.com^
 ||threatmetrix.com^
 ||thumb-ah.flixcdn.com^
+||tik.red^
 ||timhortons.com^
 ||toboads.com^
 ||tokiapp.net^
