@@ -1624,7 +1624,6 @@
 ||stats.me^$third-party
 ||stats.wp.com^$third-party
 ||vk-cdn.net^$third-party
-||vk.ru^$third-party
 !
 ||microsoft.com/c.gif$image,xmlhttprequest
 !
@@ -2127,6 +2126,7 @@ www.reddit.com##.h-0.z-1.top-\[var\(--shreddit-header-height\)\].sticky
 www.reddit.com##.xs\:rounded-4.hover\:bg-neutral-background-hover.cursor-pointer.py-md.px-md.my-2xs.gap-md.items-center.isolate.relative.xs\:flex.grid
 www.reddit.com##shreddit-post > span:nth-child(1)
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
+www.tiktok.com##.launch-popup-sheet-host
 www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
 www.youtube.com###country-code
 www.youtube.com###sponsor-button
