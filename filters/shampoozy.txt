@@ -225,7 +225,6 @@
 ||bmedia.justservingfiles.net^
 ||bnc.lt^
 ||boeing.com^
-||bongacams.com^
 ||bootstrapcdn.com/analytics^
 ||bootstrapcdn.com^
 ||branch.io^
@@ -234,6 +233,7 @@
 ||brazzersnetwork.com^
 ||brightcove.com/analytics^
 ||browser-intake-datadoghq.com^
+||brutalballbusting.com^
 ||bulecams.com^
 ||bunny.net^
 ||bunnyranch.com^
@@ -252,6 +252,7 @@
 ||cams.bdsmstreak.com^
 ||camsconnect.dev^
 ||camsexfree.net^
+||camsfinder.com^
 ||camsoda.com^
 ||camsparty.com^
 ||candiru.com^
@@ -715,6 +716,7 @@
 ||notegpt.io^
 ||nowifigames.org^
 ||nsa.gov^
+||nsfw.tools^
 ||nsfwlists.com^
 ||nsogroup.com^
 ||nsxra.online^
@@ -1123,6 +1125,7 @@
 ||wetab.org^
 ||whatfix.com^
 ||whatruns.com^
+||whoreshub.com^
 ||wicked.com^
 ||widgets.outbrain.com^
 ||widgets.wp.com^
@@ -1148,6 +1151,7 @@
 ||xn--42c6ac5cyaw4e1e.net^
 ||xo.show^
 ||xpeach.app^
+||xtease.com^
 ||xujangram.com^
 ||xxx-tracker.com^
 ||yaahlan.fun^
