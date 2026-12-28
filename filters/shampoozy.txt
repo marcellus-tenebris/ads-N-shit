@@ -850,6 +850,7 @@
 ||reporo.net^
 ||revancedmanager.app^
 ||revcontent.com^
+||reviewaiglobal.com^
 ||rgcams.com^
 ||richrelevance.com^
 ||riff-video-chat.com^
@@ -2118,7 +2119,9 @@ www.aznude.com##.native-footer-mobile
 www.deviantart.com##.DuRxKc
 www.deviantart.com##.WBKYLB.MUL49O.odC8_l
 www.deviantart.com##.vwOQMI.H05k4q.Q4hL4R.p1Al36
+www.facebook.com##.above-bottom.fixed-container.m
 www.facebook.com##.x1v0nzow.x1ceravr.xgmub6v.x193iq5w
+www.facebook.com##div.vertically-snappable.bg-s10.m > div.m > .bg-s45.m
 www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
