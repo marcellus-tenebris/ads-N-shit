@@ -49,8 +49,6 @@
 ||adobe.com^
 ||adobedc.net^
 ||adobedtm.com^
-||ads-api.tiktok.com^
-||ads-api.twitter.com^
 ||ads-sg.tiktok.com^
 ||ads.facebook.com^
 ||ads.linkedin.com^
@@ -72,7 +70,6 @@
 ||adspyglass.com^
 ||adsrvr.org^
 ||adsterra.com^
-||adsupply.com^
 ||adtago.s3.amazonaws.com^
 ||adtech.yahooinc.com^
 ||adult-match.xxx^
@@ -90,7 +87,6 @@
 ||adverti.com^
 ||advertisers.truecaller.com^
 ||advertising-api-eu.amazon.com^
-||advertising.apple.com^
 ||advice-ads.s3.amazonaws.com^
 ||adxpansion.com^
 ||adxxx.com^
@@ -144,7 +140,6 @@
 ||analytics.yahoo.com^
 ||anthropic.com/crawlers^
 ||antisemitism.org^
-||api-adservices.apple.com^
 ||api.bigdatacloud.net^
 ||api.segment.io^
 ||apk.com^
@@ -1108,7 +1103,6 @@
 ||waystomeet.com^
 ||wbdprivacy.com^
 ||wd.adcolony.com^
-||weather-analytics-events.apple.com^
 ||webmaster.drtuber.com^
 ||webmaster.iceporn.com^
 ||webmasters.porngem.com^
@@ -1399,7 +1393,6 @@
 ||geo.yahoo.com^$third-party
 ||graph.facebook.com^$third-party
 ||grs.hicloud.com^$third-party
-||iadsdk.apple.com^$third-party
 ||imasdk.googleapis.com^$third-party
 ||impression.appsflyer.com^$third-party
 ||iot-eu-logser.realme.com^$third-party
