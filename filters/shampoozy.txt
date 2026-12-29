@@ -276,6 +276,7 @@
 ||chartbeat.net^
 ||chatsex.xxx^
 ||chatsexocam.com^
+||chattb.net^
 ||chaturbate.com^
 ||chaturbate.lat^
 ||chevron.com^
@@ -580,6 +581,7 @@
 ||kasuvio.com^
 ||katybigcherry.com^
 ||kctag.net^
+||kee7l5zj.xyz^
 ||kink.com^
 ||kinkedai.com^
 ||kisslater.com^
@@ -1960,6 +1962,7 @@
 ##.ad-ingrid-holder.ad-zone
 ##.ad-placeholder
 ##.ad-sdk-pause-overlay.ad-sdk-overlay
+##.ad-top
 ##.ad-under
 ##.ad-unit__label
 ##.adbox
