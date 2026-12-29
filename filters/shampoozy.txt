@@ -661,6 +661,7 @@
 ||moat.com^
 ||moatads.com^
 ||mobvista.com^
+||mohematy.com^
 ||monatglobal.com^
 ||monetag.com^
 ||mooselogi.com^
@@ -936,7 +937,6 @@
 ||st-n.ads4-adnow.com^
 ||st-n.ads5-adnow.com^
 ||st-n.gsasd.info^
-||star7iha602.7lha.com^
 ||starshub.com^
 ||startapp.com^
 ||startappexchange.com^
