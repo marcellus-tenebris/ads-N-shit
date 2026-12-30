@@ -29,6 +29,7 @@
 ||accounts.google.com^
 ||acquiredeceasedundress.com^
 ||acxiom.com^
+||ad-popmart.com^
 ||ad.twinrdengine.com^
 ||adc3-launch.adcolony.com^
 ||adcolony.com^
@@ -349,6 +350,7 @@
 ||discountedporn.com^
 ||discover-tech.io^
 ||disqus.com^
+||dividass.xyz^
 ||dogfartnetwork.com^
 ||donaldjtrump.com^
 ||doppiocdn.com^
@@ -925,6 +927,9 @@
 ||smartlook.cloud^
 ||snailscrambledcontrivance.com^
 ||snowplowanalytics.com^
+||socialpeeks.com^
+||socialpeeks.info^
+||socialpeeks.net^
 ||softonic.com^
 ||sonobi.com^
 ||sovrn.com^
@@ -994,6 +999,7 @@
 ||threatmetrix.com^
 ||thumb-ah.flixcdn.com^
 ||tik.red^
+||timebucks.com^
 ||timhortons.com^
 ||toboads.com^
 ||tokiapp.net^
