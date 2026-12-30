@@ -287,6 +287,7 @@
 ||createailatina.com^
 ||createaishemale.com^
 ||creepjs.com^
+||crewlatinas.com^
 ||criteo.com^
 ||crxmouse.com^
 ||cryptoloot.pro^
@@ -705,6 +706,7 @@
 ||pagead2.googleadservices.com^
 ||pagead2.googlesyndication.com^
 ||palantir.com^
+||pantyland.com^
 ||pardot.com^
 ||parsely.com^
 ||payshows.com^
@@ -752,6 +754,7 @@
 ||pornlynx.com^
 ||pornmate.com^
 ||pornnetworkdeals.com^
+||porntourist.com^
 ||pornworks.com^
 ||pornworksai.com^
 ||pornx.co^
@@ -1075,7 +1078,6 @@
 ||xhubtraffic.com^
 ||xhubtraffic^
 ||xiaomi.com^
-||xliiirdr.com^
 ||xlovecam.com^
 ||xmodeai-asian.com^
 ||xn--42c6ac5cyaw4e1e.net^
