@@ -1,6 +1,6 @@
 #!/bin/bash
 
-file=~/Projects/ads-N-shit/filters/shampoozy.txt
+file=~/repos/ads-N-shit/filters/shampoozy.txt
 
 LC_ALL=C awk '
 function flush(    cmd) {
