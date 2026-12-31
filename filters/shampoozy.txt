@@ -2062,7 +2062,6 @@ www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeV
 www.youtube.com##.ytp-overlay-bottom-right
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(2)
 www.youtube.com##div.ytFlexibleActionsViewModelAction:nth-of-type(3)
-www.youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:nth-of-type(2)
 www.youtube.com##yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost:nth-of-type(3)
 www.youtube.com##ytd-rich-item-renderer:has(.yt-badge-shape__text):has-text(Members only)
 www.youtube.com##ytd-rich-item-renderer:has-text(Members only)
