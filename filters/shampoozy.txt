@@ -457,6 +457,7 @@
 ||go.gsrv.org^
 ||go.gsrv^
 ||go.mavrtracktor.com^
+||gofuckthat.com^
 ||gold73.gaya-sa.org^
 ||goldmansachs.com^
 ||goloveai.com^
@@ -586,6 +587,7 @@
 ||maskify-ai-video-effects.en.softonic.com^
 ||maskify.com^
 ||mathtag.com^
+||mature4k.com^
 ||maxai.app^
 ||maxai.co^
 ||maxai.com^
@@ -756,6 +758,7 @@
 ||pornlynx.com^
 ||pornmate.com^
 ||pornnetworkdeals.com^
+||pornseries.com^
 ||porntourist.com^
 ||pornworks.com^
 ||pornworksai.com^
@@ -1877,8 +1880,6 @@
 /lo$domain=milftvx.com|sextvx.com
 /logo$domain=vidara.to
 /telegram$domain=celebritymovieblog.com
-!
-*##+js(nowoif, /vidzx\.org|epicgfs\.com|danude.\com/)
 !
 *##a:is([href*="aberatii.com"], [href*="spicy-box.com"]):watch-attr(href):remove-attr(href)
 !
