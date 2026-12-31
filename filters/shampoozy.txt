@@ -1658,7 +1658,6 @@
 ||openai.com/api/analytics^$xmlhttprequest
 ||openai.com/api/logs^$xmlhttprequest
 ||openai.com/cdn-cgi/rum$xmlhttprequest
-||orange.eg/analytics$xmlhttprequest
 ||osn.com/api/analytics$xmlhttprequest
 ||outlook.live.com/mail/0/action/tracing/$xmlhttprequest
 ||outlook.live.com/owa/0/odata/v1/telemetry/$xmlhttprequest
@@ -2049,7 +2048,6 @@ www.instagram.com##div[role="button"]:has(svg[aria-label="Repost"]):upward(1)
 www.reddit.com###mosaic-pdp-feed
 www.reddit.com##.block.xs\:min-w-\[316px\].xs\:w-\[316px\].w-full.right-sidebar
 www.reddit.com##.h-0.z-1.top-\[var\(--shreddit-header-height\)\].sticky
-www.reddit.com##.rpl-dialog
 www.reddit.com##.xs\:rounded-4.hover\:bg-neutral-background-hover.cursor-pointer.py-md.px-md.my-2xs.gap-md.items-center.isolate.relative.xs\:flex.grid
 www.reddit.com##shreddit-post > span:nth-child(1)
 www.threads.com##.xzkaem6.x1n2onr6.__fb-light-mode
