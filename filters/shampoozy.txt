@@ -1866,13 +1866,14 @@
 !
 /*.gif$domain=aznude.com|fpo.xxx|juicyvid.com|sextvx.com|thenipslip.com
 /*.ico$domain=aznude.com
-/*.svg$domain=celebmasta.com|fapnado.com|mjedge.net
+/*.svg$domain=celebmasta.com|fapnado.com|mjedge.net|vidara.to
 !
 /avatars$domain=3movs.com|allclassic.porn|eporner.com
 /blog$domain=eporner.com
+/content_sources$domain=sexvid.xxx|xcafe.com
 /countries$domain=xfreehd.com
 /flags$domain=3movs.com|eporner.com|txxx.me|xvideos.com|yesvids.com
-/img$domain=celebritymovieblog.com
+/img$domain=celebritymovieblog.com|ukdevilz.com
 /lo$domain=milftvx.com|sextvx.com
 /logo$domain=vidara.to
 /telegram$domain=celebritymovieblog.com
