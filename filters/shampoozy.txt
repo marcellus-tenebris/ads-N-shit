@@ -154,6 +154,7 @@
 ||bangbros.com^
 ||bangbrosnetwork.com^
 ||bannedsextapes.com^
+||bannerator.com^
 ||barilliance.com^
 ||bbwsexdates.net^
 ||bcash4you.com^
@@ -671,6 +672,7 @@
 ||nsxra.online^
 ||nudata.com^
 ||nudatasecurity.com^
+||nude-virgins.info^
 ||nudely.fit^
 ||nudex.top^
 ||nudify.now^
@@ -952,7 +954,6 @@
 ||trc.taboola.com^
 ||trello.com^
 ||trendyporn.com^
-||trfpump.com^
 ||trialhd.com^
 ||triplelift.com^
 ||trk.cash^
@@ -1876,6 +1877,10 @@
 /logo$domain=vidara.to
 /telegram$domain=celebritymovieblog.com
 !
+*##+js(nowoif, /vidzx\.org|epicgfs\.com|danude.\com/)
+!
+*##a:is([href*="aberatii.com"], [href*="spicy-box.com"]):watch-attr(href):remove-attr(href)
+!
 ###abmessage
 ###ad_popup
 ###adinhead
@@ -1923,6 +1928,7 @@
 ##.cz-aside-ad-label
 ##.discord-widget-content
 ##.discount-popup
+##.dn-native-ads.dn-grid
 ##.download-btn
 ##.download-overlay
 ##.download-vip-subscribe
