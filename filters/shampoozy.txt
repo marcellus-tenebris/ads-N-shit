@@ -626,6 +626,7 @@
 ||morpheapp.net^
 ||mouseflow.com^
 ||mouseflow.de^
+||mrgay.com^
 ||mrpov.com^
 ||mrskin.com^
 ||museher.com^
