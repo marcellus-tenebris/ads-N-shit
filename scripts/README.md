@@ -1,1 +1,1 @@
-### Filter List Sorting Script
+### Filter List Sorting Script.

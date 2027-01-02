@@ -575,6 +575,7 @@
 ||lpcrush.com^
 ||luckyorange.com^
 ||luckypick.top^
+||luplaylu.com^
 ||luxyescort.com^
 ||made.porn^
 ||magmaclick.com^
@@ -1842,8 +1843,6 @@
 ||vxf3db5.cachefly.net/*.mp4$media
 ||x-x-x.tube/*/spicy-box.*$media
 !
-||*/*RTA*.*$image
-||*/*rta*.*$image
 ||*/captcha/comments/$image
 !
 ||assets.tumblr.com/pop/src/assets/images/house-rightrail-premium-with-patio-47ce20b6.gif$image
@@ -1876,9 +1875,10 @@
 /content_sources$domain=sexvid.xxx|xcafe.com
 /countries$domain=xfreehd.com
 /flags$domain=3movs.com|eporner.com|txxx.me|xvideos.com|yesvids.com
-/img$domain=celebritymovieblog.com|ukdevilz.com
+/img$domain=abxxx.com|celebritymovieblog.com|ukdevilz.com
 /lo$domain=milftvx.com|sextvx.com
 /logo$domain=vidara.to
+/spicy-box$domain=x-x-x.tube
 /telegram$domain=celebritymovieblog.com
 !
 *##a:is([href*="aberatii.com"], [href*="spicy-box.com"]):watch-attr(href):remove-attr(href)
@@ -1971,6 +1971,7 @@
 ##.native-ad-grid
 ##.newsletter-popup
 ##.nopop.jw-hardlink-btn.jw-custom-btn
+##.nopop.undressai
 ##.notification-bar
 ##.notification-request
 ##.overlay
