@@ -548,6 +548,7 @@
 ||kuaishou.com^
 ||kwikylive.com^
 ||labadena.com^
+||latinacasting.com^
 ||launch.appsflyer.com^
 ||lazybumblebee.com^
 ||ldplayer.net^
@@ -805,6 +806,7 @@
 ||realdeepfakes.to^
 ||realitykings.com^
 ||reasedoper.pw^
+||redditspace.com^
 ||redirect.traff.pro^
 ||refpa39407.com^
 ||reoxidizedkenchescyaneous.forum^
@@ -1599,7 +1601,6 @@
 ||cloudflare.com/cdn-cgi/beacon/expect-ct$xmlhttprequest
 ||cloudflare.com/cdn-cgi/rum$xmlhttprequest
 ||cnn.com/cnn/metrics/$xmlhttprequest
-||disneyplus.com/analytics$xmlhttprequest
 ||edge.microsoft.com/api/telemetry/$xmlhttprequest
 ||facebook.com/ajax/bootloader-endpoint/$xmlhttprequest
 ||facebook.com/ajax/bz$xmlhttprequest
@@ -1728,7 +1729,6 @@
 ||xvideos.com/track/$xmlhttprequest
 ||youporn.com/stats$xmlhttprequest
 ||youporn.com/track/$xmlhttprequest
-||zoom.us/wc/tracking$xmlhttprequest
 !
 ||aliexpress.*^$removeparam=/^scm[_a-z-]*=/
 ||aliexpress.*^$removeparam=af
@@ -1879,8 +1879,11 @@
 /img$domain=abxxx.com|celebritymovieblog.com|ukdevilz.com
 /lo$domain=milftvx.com|sextvx.com
 /logo$domain=vidara.to
+/pro$domain=letterboxd.com
 /spicy-box$domain=x-x-x.tube
+/story$domain=letterboxd.com
 /telegram$domain=celebritymovieblog.com
+/tumblrmar$domain=tumblr.com
 !
 *##a:is([href*="aberatii.com"], [href*="spicy-box.com"]):watch-attr(href):remove-attr(href)
 !
